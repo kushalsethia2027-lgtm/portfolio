@@ -14,3 +14,8 @@
 .edu-logo:has(img){background:#fff;overflow:hidden}.edu-logo img{width:90%;height:90%;max-width:90%;max-height:90%;object-fit:contain}
 
 .edu-logo-initials{display:none}.edu-logo-fallback .edu-logo-initials{display:block;color:#111}
+
+/* Keep the education-to-camera-roll transition close without clipping the timeline. */
+.education-section{padding-bottom:32px}
+.edu-list{padding-bottom:16px}
+@media(max-width:600px){.education-section{padding-bottom:24px}.edu-list{padding-bottom:12px}}
