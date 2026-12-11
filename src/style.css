@@ -76,4 +76,4 @@ html{scroll-behavior:smooth}.about-section{min-height:100svh;padding:140px 24px 
 /* Slightly larger mobile headline; tighter tracking keeps it within the screen. */
 @media(max-width:600px){.hero-heading{font-size:20.2vw;letter-spacing:-.08em}}
 
-@media (min-width: 601px){.work-tile .tile-photo[src="/assets/marquee/unwind.webp"]{object-position:center top}}
+@media (min-width: 601px){.work-tile:has(.tile-photo[src="/assets/marquee/unwind.webp"]){background-image:linear-gradient(#101019aa,#101019aa),url("/assets/marquee/unwind.webp");background-size:cover;background-position:center top}.work-tile .tile-photo[src="/assets/marquee/unwind.webp"]{object-fit:contain;object-position:center top}}
