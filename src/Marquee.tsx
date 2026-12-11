@@ -2,7 +2,7 @@ import {useEffect, useRef, useState} from 'react';
 import {motion, useScroll, useTransform} from 'framer-motion';
 const tiles=[
  {title:'alliantgroup',type:'GTM & transformation',line:'PIPELINE → POSSIBILITY',color:'#273e8a',image:'/assets/marquee/alliantgroup.webp',alt:'Kushal at Independence Plaza during his US HQ visit'},
- {title:'Unwind After Nine',type:'Venture building',line:'IDEA / MARKET / LEARN',color:'#733f63',image:'/assets/marquee/unwind.webp',alt:'Kushal and teammates at their Unwind After Nine stall'},
+ {title:'Unwind After Nine',type:'Venture building',line:'IDEA / MARKET / LEARN',color:'#733f63',image:'/assets/marquee/unwind-stall1.jpg',alt:'Kushal and teammates at their Unwind After Nine stall'},
  {title:'Jet Airways Revival',type:'Strategy case',line:'A NEW FLIGHT PLAN',color:'#725338'},
  {title:'Pioneer',type:'Business development',line:'SYSTEMS THAT MOVE',color:'#43395f'},
  {title:'Masters’ Union',type:'Technology & business',line:'ALWAYS A STUDENT',color:'#39444b',image:'/assets/marquee/masters-union.webp',alt:'Masters’ Union group at an event'},
