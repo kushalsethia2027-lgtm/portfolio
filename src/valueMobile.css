@@ -1,0 +1,25 @@
+/* Portrait compositions: preserve object proportions instead of shrinking desktop scenes. */
+@media(max-width:600px){
+.value-proof{min-width:0}.value-proof>figure{max-width:100%;min-width:0}
+.contact-scene,.week-scene,.performance-scene,.venture-scene{padding:24px 20px}
+.contact-composition{grid-template-columns:1fr;gap:26px;margin-top:30px}.contact-book{max-width:330px;margin:auto}.contact-page{padding:14px 8px}.contact-entries{gap:9px 5px}.contact-entry svg{width:11px}.page-heading{font-size:7px}.contact-scene .book-wrap p{margin-top:25px;font-size:12px}.book-results{display:grid;grid-template-columns:1fr 1fr;align-items:center;column-gap:20px}.book-results>strong{grid-column:1;grid-row:1;font-size:40px}.book-results>span{grid-column:1;grid-row:2}.book-results>div{grid-column:2;grid-row:1 / 3;margin:0}.book-results b{font-size:36px}
+.planner{padding:24px 10px 14px}.planner-title{flex-direction:column;align-items:flex-start;gap:4px}.planner-title strong{font-size:11px}.planner-title>span{font-size:10px;max-width:none}.weekday{font-size:10px}.planner-days{gap:6px}.task-slip{height:28px;padding:5px 3px}.free-space{height:62px}.week-results strong{font-size:36px}.week-results span{font-size:12px}
+.performance-stage{height:285px}.variance-report{left:0;right:0;padding:16px 10px}.report-heading b{font-size:10px}.report-heading span{font-size:10px}.report-labels{font-size:12px}.variance-report svg{min-height:120px}.jewel-store{left:3%;right:3%;top:100px}.performance-results strong{font-size:36px}
+.venture-composition{grid-template-columns:1fr;gap:20px}.stall-stage{width:100%;max-width:300px;margin:auto;height:250px}.stall-sign{font-size:11px}.stall-sign b{font-size:13px}.stall-counter span{font-size:9px}.venture-receipt{width:210px;max-width:100%;box-sizing:border-box;justify-self:center;padding:22px 20px 28px}.venture-receipt small{font-size:10px}.venture-receipt strong{font-size:40px}.venture-receipt>b{font-size:32px}.venture-receipt>span{font-size:13px}.receipt-footer{font-size:9px}
+}
+
+/* Use the portrait composition whenever a scene's column would be too narrow. */
+@media(min-width:801px) and (max-width:1150px){.value-row .value-proof{grid-template-columns:1fr}}
+.page-heading{font-size:10px}.contact-scene header,.week-scene header,.performance-scene header,.venture-scene header{font-size:14px}
+@media(max-width:600px){.value-row .value-proof{padding:16px}.page-heading{font-size:10px;letter-spacing:0}.revenue-scene{padding:24px 16px}.revenue-route{width:min(200px,100%)}.revenue-stop span{width:130px}.planner-title strong,.planner-title>span,.weekday{font-size:12px}.stall-sign,.stall-sign b{font-size:14px}.stall-counter span,.receipt-footer{font-size:12px}.revenue-scene figcaption{letter-spacing:0;font-size:12px}.nav{gap:10px;flex-wrap:wrap}.motion-toggle{margin-left:auto}}
+.value-row .value-proof:has(.revenue-scene){grid-template-columns:1fr}
+.revenue-stop span{font-size:14px;width:120px}
+.revenue-scene figcaption{font-size:12px}
+@media(max-width:600px){.revenue-stop span{width:130px}}
+
+@media(max-width:600px){.venture-scene .venture-composition{grid-template-columns:minmax(0,1fr)}.stall-stage{min-width:0}.weekday{font-size:10px}.stall-sign{height:52px}.stall-post{top:52px}.stall-counter span{letter-spacing:0}}
+
+@media(max-width:600px){.weekday{font-size:12px}}
+
+/* Reduce desktop visual panels while retaining their natural proportions. */
+@media(min-width:1001px){.value-row .value-proof>figure{width:70%;justify-self:center;align-self:start}}

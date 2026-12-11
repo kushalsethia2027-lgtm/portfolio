@@ -1,0 +1,14 @@
+import {useEffect,useRef,useState} from 'react';
+import './ventureStall.css';
+const clamp=(n:number)=>Math.max(0,Math.min(1,n));
+export default function VentureStall({paused}:{paused:boolean}){
+ const root=useRef<HTMLElement>(null);const [time,setTime]=useState(paused?8:0);
+ useEffect(()=>{if(paused){setTime(8);return}let frame=0,last=0,t=0,visible=true;const observer=new IntersectionObserver(e=>{visible=e[0].isIntersecting});if(root.current)observer.observe(root.current);const tick=(now:number)=>{if(visible&&!document.hidden){t=Math.min(8,t+(last?(now-last)*1.5/1000:0));setTime(t)}last=now;if(t<8)frame=requestAnimationFrame(tick)};frame=requestAnimationFrame(tick);return()=>{cancelAnimationFrame(frame);observer.disconnect()}},[paused]);
+ const build=clamp(time/.8),customer=clamp((time-1.8)/1.1),sale=clamp((time-3)/1),receipt=clamp((time-4.2)/.7),revenue=clamp((time-5)/1.4),margin=clamp((time-6.4)/1);
+ return <figure ref={root} className="venture-scene" aria-label="Unwind After Nine pop-up stall serves a customer. Overall venture results: over two and a half lakh rupees revenue and 42 percent gross margin."><header>AN IDEA MEETS<br/><b>ITS FIRST CUSTOMER.</b></header><div className="venture-composition"><div className="stall-stage">
+ <div className="pop-up-stall" style={{opacity:build,transform:`translateY(${16*(1-build)}px)`}}><div className="stall-sign">UNWIND<br/><b>AFTER NINE</b></div><div className="stall-post left"/><div className="stall-post right"/><div className="stall-display">{[0,1,2].map(n=><div key={n} className="product-stand" style={{opacity:clamp((time-.7-n*.15)*2)}}><i className={'abstract-product product-'+n}/></div>)}</div><div className="stall-counter"><span>GOOD IDEAS.<br/>REAL CUSTOMERS.</span><i/></div><div className="stall-feet"/></div>
+ <svg className="stall-customer" viewBox="0 0 70 140" aria-hidden="true" style={{opacity:customer,transform:`translateX(${35*(1-customer)}px)`}}><circle cx="35" cy="17" r="12" fill="#a5afbf"/><path d="M20 38Q35 31 50 38L57 82H15Z" fill="#44516a"/><path d="M22 81 20 133M47 81l6 52" stroke="#8491a7" strokeWidth="10" strokeLinecap="round"/><path d="m20 45-14 30 12 8" fill="none" stroke="#a5afbf" strokeWidth="8" strokeLinecap="round"/></svg>
+ <div className="purchase-product" style={{opacity:time>=3&&time<4.15?1:0,left:`${45+sale*32}%`,top:`${48+sale*18-Math.sin(sale*Math.PI)*14}%`}}/>
+ <div className="stall-bag" style={{opacity:customer}}><i/><span>U/N</span></div>
+ </div><div className="venture-receipt" style={{opacity:receipt,transform:`translateY(${15*(1-receipt)}px)`}}><small>VENTURE RESULTS</small><div className="receipt-rule"/><strong>₹{(2.5*revenue).toFixed(1)}L{revenue===1?'+':''}</strong><span>revenue</span><div className="receipt-rule"/><b>{Math.round(margin*42)}%</b><span>gross margin</span><div className="margin-track"><i style={{width:`${margin*42}%`}}/></div><div className="receipt-footer">TEST. SELL. LEARN.</div></div></div></figure>
+}

@@ -1,0 +1,6 @@
+export const education = [
+ {title:"Masters’ Union",place:'Gurugram',programme:'PGP in Technology and Business Management',year:'2026 →',logo:'/assets/education/masters-selected.png',initials:'MU',pointers:['Recipient of the Manoj Kohli Merit-based Scholarship (10%).','Scholarship granted to the top 15% of a cohort of 400+ students.','₹2.5L+ revenue at 42% margin. Built Unwind After Nine, an e-commerce venture, 0 to 1.']},
+ {title:'Osmania University',place:'Hyderabad',programme:'Bachelor of Business Administration',year:'2020–2023',logo:'https://www.osmania.ac.in/images/ou.png',initials:'OU',pointers:['CGPA: 8.56/10.','Founding member, Entrepreneurship Development Cell.','Student President, National Service Scheme.']},
+ {title:'DDMS (AMS) P. Obul Reddy Public School',place:'Hyderabad',programme:'CBSE Class XII · Commerce',year:'2019–2020',logo:'/assets/education/obul.png',initials:'POR',pointers:['Scored 92.27%.','Sports Captain; two gold medals in interstate basketball.','Best Chair recognition.']},
+ {title:'Jubilee Hills Public School',place:'Hyderabad',programme:'CBSE Class X',year:'2017–2018',logo:'/assets/education/jhps-selected.jpg',initials:'JHPS',pointers:['Scored 92.83%.','National Topper in Computer Science: 100/100.','Two gold medals and one silver in basketball and football.']},
+];
