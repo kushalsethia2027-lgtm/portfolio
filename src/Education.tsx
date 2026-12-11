@@ -11,7 +11,7 @@ export function Education({paused}:{paused:boolean}){
  useLayoutEffect(()=>{
   if(!root.current)return;
   if(paused)return;
-  const lenis=new Lenis({autoRaf:false,anchors:true});
+  const lenis=new Lenis({autoRaf:false,anchors:true,lerp:0.16});
   setSmoothScroll(lenis);
   const tick=(t:number)=>lenis.raf(t*1000);
   lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(tick);
