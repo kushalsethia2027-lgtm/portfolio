@@ -1,5 +1,5 @@
 import {useEffect, useRef, useState} from 'react';
-import {motion, useScroll, useTransform} from 'framer-motion';
+import {motion, useScroll, useTransform, useSpring} from 'framer-motion';
 const tiles=[
  {title:'alliantgroup',type:'GTM & transformation',line:'PIPELINE → POSSIBILITY',color:'#273e8a',image:'/assets/marquee/alliantgroup.webp',alt:'Kushal at Independence Plaza during his US HQ visit'},
  {title:'Unwind After Nine',type:'Venture building',line:'IDEA / MARKET / LEARN',color:'#733f63',image:'/assets/marquee/unwind-stall1.jpg',alt:'Kushal and teammates at their Unwind After Nine stall'},
@@ -27,7 +27,8 @@ function Row({row, paused, offset}: {row:number; paused:boolean; offset:ReturnTy
     observer.observe(group);
     return () => {observer.disconnect(); window.removeEventListener('resize', update);};
   }, []);
-  const x = useTransform(offset, value => {
+  const smoothOffset = useSpring(offset, {stiffness: 90, damping: 28, mass: 0.6});
+  const x = useTransform(smoothOffset, value => {
     // Start with one quarter of the viewport showing Pioneer.
     // Keep the original scroll speed and opposite travel direction.
     const movement = (row === 0 ? value : -leadingCrop - Math.max(0, value + 200));
@@ -57,11 +58,9 @@ export function Marquee({paused}:{paused:boolean}) {
       setSectionTop((ref.current?.getBoundingClientRect().top || 0) + window.scrollY);
       setViewportHeight(window.innerHeight);
     };
-    const observer = new ResizeObserver(update);
-    observer.observe(document.body);
     window.addEventListener('resize', update);
     update();
-    return () => {observer.disconnect(); window.removeEventListener('resize', update);};
+    return () => {window.removeEventListener('resize', update);};
   }, []);
   const offset = useTransform(scrollY, value => (value - sectionTop + viewportHeight) * 0.3 - 200);
   return <section ref={ref} className="work-marquee" aria-label="A glimpse of my work">
