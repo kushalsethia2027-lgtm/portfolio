@@ -27,7 +27,7 @@ function Row({row, paused, offset}: {row:number; paused:boolean; offset:ReturnTy
     observer.observe(group);
     return () => {observer.disconnect(); window.removeEventListener('resize', update);};
   }, []);
-  const smoothOffset = useSpring(offset, {stiffness: 90, damping: 28, mass: 0.6});
+  const smoothOffset = useSpring(offset, {stiffness: 220, damping: 25, mass: 0.4});
   const x = useTransform(smoothOffset, value => {
     // Start with one quarter of the viewport showing Pioneer.
     // Keep the original scroll speed and opposite travel direction.
@@ -62,7 +62,7 @@ export function Marquee({paused}:{paused:boolean}) {
     update();
     return () => {window.removeEventListener('resize', update);};
   }, []);
-  const offset = useTransform(scrollY, value => (value - sectionTop + viewportHeight) * 0.3 - 200);
+  const offset = useTransform(scrollY, value => (value - sectionTop + viewportHeight) * 0.6 - 200);
   return <section ref={ref} className="work-marquee" aria-label="A glimpse of my work">
     <p className="marquee-label">A FEW THINGS I’VE PUT IN MOTION</p>
     <Row row={0} paused={paused} offset={offset}/><Row row={1} paused={paused} offset={offset}/>
