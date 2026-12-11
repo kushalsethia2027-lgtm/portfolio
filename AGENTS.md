@@ -1,0 +1,44 @@
+# Portfolio agent guide
+
+This file gives future assistants shared context for Kushal Sethia's portfolio. Read it at the start of a task, then inspect the current files and recent Git history. The repository and the user's latest instructions are the source of truth; this document can become stale.
+
+## Working agreement
+
+- This is Kushal's general portfolio for strategy, consulting, growth and business operations. Keep claims, figures and links accurate; do not invent achievements.
+- Preserve the existing visual direction, animation and responsive behavior unless the user requests a change. Respect reduced-motion settings and the site's motion control.
+- When the user asks for a preview before publishing, show a reviewable preview and wait for approval. An explicit later request to publish overrides that for the requested change.
+- The `main` branch is connected to Netlify and commits may automatically trigger a production deployment. Check the current hosting and domain configuration before assuming a deployment is live. Never change DNS, domains, another site or hosting settings as a side effect of an unrelated edit.
+- Before making changes, fetch the latest `main`, inspect recent commits and preserve other people's work. Don't overwrite changes made from another account. Verify the target branch's current head before pushing.
+- After each completed change, add a concise entry to the change log below: date, change, relevant files, verification, and publication status if known. Use accurate details; mark uncertainty explicitly. Update this file in the same commit when practical. Git history remains the authoritative detailed record.
+- Do not include secrets, credentials or private personal information in this public repository.
+
+## Project
+
+- Repository: `kushalsethia2027-lgtm/portfolio`; main branch: `main`.
+- React, TypeScript and Vite. Run `npm install` or `npm ci`, then `npm run build`. The build output is `dist`.
+- Main source is under `src/`; public assets are under `public/assets/`.
+- `src/content.ts` holds hero copy and links; `src/Marquee.tsx` contains the moving image rows; `src/Value.tsx` contains the value accordion; `src/Education.tsx` and `src/CameraRoll.tsx` render the education and camera-roll sections. Check the latest source for current behavior.
+- The desired hero line is “I find where growth gets stuck and help move it forward.” without a dash between “stuck” and “and”.
+- The Unwind After Nine marquee card should match the dimensions of the other cards. The user selected the newer stall photo in `public/assets/marquee/unwind-stall1.jpg`, cropped from the top.
+- The user reported mobile image-row glitches and the page jumping to the top when a value card opens. Changes addressing those issues are in the repository; verify on a real mobile device when possible.
+
+## Hosting and domain
+
+- A Netlify project named `kushalsethia-portfolio` was connected to this repository, with `kushalsethia.online` configured as its custom domain. The user also explored Vercel. Actual hosting, DNS and certificate status may have changed; check current settings rather than relying on this note.
+- A successful GitHub push is not proof that a deployment or a custom domain is live. Check the deployment status and the exact URL when reporting publication.
+- The user's previous Swiggy and other portfolio sites are separate projects. Do not modify them unless requested.
+
+## Change log
+
+The following entries summarize verified Git commits, not a complete account of earlier work. Commit dates use UTC. Git history contains the exact changes.
+
+### 2026-12-11
+
+- `26b420b` and `0c75586`: commits titled “Improve scrolling and work card responsiveness.” Inspect their diffs for exact scope.
+- `534e9d7`: “Reduce gap before camera roll.” Inspect the diff for exact scope.
+- `015a6cd`: smoothed image-row scroll movement and removed a mobile scroll correction when value cards open; changed `src/Marquee.tsx` and `src/Value.tsx`. Local production build passed before push; physical-phone verification was not confirmed.
+- `4fb939f`: replaced the Unwind marquee image with the user-provided stall photo, restored same-size card framing, and positioned the photo crop. Netlify deployment was observed as ready.
+- `25dc262` and `560b5e4`: removed the dash from the hero introduction and matching page description. Netlify deployment was observed as ready; users may need to refresh cached copies.
+- `8561377`: commit titled “Fix corrupted approved portrait asset.” Inspect the diff for exact scope.
+- Earlier photo framing commits `501aa8a`, `285150a`, and `fd78219` were superseded by the later photo replacement above.
+- This guide was added to share verified context and establish the ongoing change-log process.
