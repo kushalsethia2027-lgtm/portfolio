@@ -36,6 +36,8 @@ The following entries summarize verified Git commits, not a complete account of 
 
 ### 2026-12-12
 
+- Added a Nimantran social gathering discovery project card and link using user-provided details, without mentioning the product pivot as requested. Updated the project count. Files: `src/projects.ts`, `src/Projects.tsx`, `AGENTS.md`. Revised the description to “Built and developed” at the user’s request. Uses the shared project-card typography. Strengthened the result to “Built, launched and reached 50+ users within two weeks” following the user’s explicit clarification that this is an actual result; not independently verified. User approved publication. Production build passed; submitted through GitHub main for Vercel deployment. Verify live deployment separately.
+
 - Removed the Coca-Cola Bottling Process and NourishLoop project cards, adjusted the project count, and removed an obsolete Netlify-specific redirect. Kept the Jet Airways Netlify deck URL at the user’s request; it returned 404 when checked. Updated hosting context to Vercel per the user. Files: `src/projects.ts`, `src/Projects.tsx`, `src/projects.css`, `public/_redirects`, `AGENTS.md`. Production build passed; deployment status to be verified. Nimantran details are pending from the user.
 
 - Replaced the Pioneer image-row card with the alliantgroup team video and added the Jet Airways video to its card, removing its last seven seconds. Files: `src/Marquee.tsx`, `public/assets/marquee/alliant-team.mp4`, `jet-airways.mp4` and their poster images. Production build passed locally; deployment status should be verified after pushing.
