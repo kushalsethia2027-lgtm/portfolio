@@ -28,9 +28,15 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 - A successful GitHub push is not proof that a deployment or a custom domain is live. Check the deployment status and the exact URL when reporting publication.
 - The user's previous Swiggy and other portfolio sites are separate projects. Do not modify them unless requested.
 
+- The former Pioneer image-row card is now the alliantgroup team card; Jet Airways uses the provided project video. Both videos are muted, loop, pause off-screen and respect the motion control.
+
 ## Change log
 
 The following entries summarize verified Git commits, not a complete account of earlier work. Commit dates use UTC. Git history contains the exact changes.
+
+### 2026-12-12
+
+- Replaced the Pioneer image-row card with the alliantgroup team video and added the Jet Airways video to its card, removing its last seven seconds. Files: `src/Marquee.tsx`, `public/assets/marquee/alliant-team.mp4`, `jet-airways.mp4` and their poster images. Production build passed locally; deployment status should be verified after pushing.
 
 ### 2026-12-11
 
