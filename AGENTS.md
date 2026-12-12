@@ -7,7 +7,7 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 - This is Kushal's general portfolio for strategy, consulting, growth and business operations. Keep claims, figures and links accurate; do not invent achievements.
 - Preserve the existing visual direction, animation and responsive behavior unless the user requests a change. Respect reduced-motion settings and the site's motion control.
 - When the user asks for a preview before publishing, show a reviewable preview and wait for approval. An explicit later request to publish overrides that for the requested change.
-- The `main` branch is connected to Netlify and commits may automatically trigger a production deployment. Check the current hosting and domain configuration before assuming a deployment is live. Never change DNS, domains, another site or hosting settings as a side effect of an unrelated edit.
+- The user reports that the portfolio is now hosted through Vercel. Commits to `main` may trigger a production deployment; verify the actual deployment and custom domains before reporting publication. Never change DNS, domains, another site or hosting settings as a side effect of an unrelated edit.
 - Before making changes, fetch the latest `main`, inspect recent commits and preserve other people's work. Don't overwrite changes made from another account. Verify the target branch's current head before pushing.
 - After each completed change, add a concise entry to the change log below: date, change, relevant files, verification, and publication status if known. Use accurate details; mark uncertainty explicitly. Update this file in the same commit when practical. Git history remains the authoritative detailed record.
 - Do not include secrets, credentials or private personal information in this public repository.
@@ -24,7 +24,7 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ## Hosting and domain
 
-- A Netlify project named `kushalsethia-portfolio` was connected to this repository, with `kushalsethia.online` configured as its custom domain. The user also explored Vercel. Actual hosting, DNS and certificate status may have changed; check current settings rather than relying on this note.
+- The user reports both portfolio domains now use Vercel, rather than Netlify. Hosting, DNS and certificate settings can change; verify their current state when needed.
 - A successful GitHub push is not proof that a deployment or a custom domain is live. Check the deployment status and the exact URL when reporting publication.
 - The user's previous Swiggy and other portfolio sites are separate projects. Do not modify them unless requested.
 
@@ -35,6 +35,8 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 The following entries summarize verified Git commits, not a complete account of earlier work. Commit dates use UTC. Git history contains the exact changes.
 
 ### 2026-12-12
+
+- Removed the Coca-Cola Bottling Process and NourishLoop project cards, adjusted the project count, and removed an obsolete Netlify-specific redirect. Kept the Jet Airways Netlify deck URL at the user’s request; it returned 404 when checked. Updated hosting context to Vercel per the user. Files: `src/projects.ts`, `src/Projects.tsx`, `src/projects.css`, `public/_redirects`, `AGENTS.md`. Production build passed; deployment status to be verified. Nimantran details are pending from the user.
 
 - Replaced the Pioneer image-row card with the alliantgroup team video and added the Jet Airways video to its card, removing its last seven seconds. Files: `src/Marquee.tsx`, `public/assets/marquee/alliant-team.mp4`, `jet-airways.mp4` and their poster images. Production build passed locally; deployment status should be verified after pushing.
 
