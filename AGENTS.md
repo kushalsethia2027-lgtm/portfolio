@@ -36,6 +36,8 @@ The following entries summarize verified Git commits, not a complete account of 
 
 ### 2026-12-12
 
+- Updated CardIQ’s result in `src/projects.ts` to 45 active users with multiple credit cards within one month of launch, as reported by the user. Preserved the existing product context and shared typography. Publishing through GitHub main to Vercel; verify deployment separately.
+
 - Added a Nimantran social gathering discovery project card and link using user-provided details, without mentioning the product pivot as requested. Updated the project count. Files: `src/projects.ts`, `src/Projects.tsx`, `AGENTS.md`. Revised the description to “Built and developed” at the user’s request. Uses the shared project-card typography. Strengthened the result to “Built, launched and reached 50+ users within two weeks” following the user’s explicit clarification that this is an actual result; not independently verified. User approved publication. Production build passed; submitted through GitHub main for Vercel deployment. Verify live deployment separately.
 
 - Removed the Coca-Cola Bottling Process and NourishLoop project cards, adjusted the project count, and removed an obsolete Netlify-specific redirect. Kept the Jet Airways Netlify deck URL at the user’s request; it returned 404 when checked. Updated hosting context to Vercel per the user. Files: `src/projects.ts`, `src/Projects.tsx`, `src/projects.css`, `public/_redirects`, `AGENTS.md`. Production build passed; deployment status to be verified. Nimantran details are pending from the user.
