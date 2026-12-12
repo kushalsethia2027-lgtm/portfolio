@@ -36,6 +36,8 @@ The following entries summarize verified Git commits, not a complete account of 
 
 ### 2026-12-12
 
+- Added the provided Duolingo final deck PDF and linked it from the Duolingo Code project. Files: `public/files/duolingo-final-deck.pdf`, `src/projects.ts`. Production build passed; Vercel deployment status to be verified.
+
 - Added the user-approved Jet Airways result: Top 5 nationally among 300+ teams at NMIMS Brandstorm, alongside the six decision gates, in `src/projects.ts`. Achievement checked against the user's résumé. Production build passed; Vercel deployment status to be verified.
 
 - Updated CardIQ’s result in `src/projects.ts` to the user-approved wording: built and launched a credit card rewards platform reaching 45 active users managing multiple cards in its first month. Production build passed locally. Pushed to GitHub main; Vercel deployment status not yet confirmed.
