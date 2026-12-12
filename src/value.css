@@ -3,3 +3,6 @@
 .value-row .value-proof>*{min-width:0;max-width:100%;box-sizing:border-box}
 
 @media(max-width:700px){.value-list{overflow-anchor:none}}
+
+/* Keep browser scroll anchoring from competing with accordion position correction. */
+.value-list { overflow-anchor: none; }

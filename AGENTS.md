@@ -36,6 +36,8 @@ The following entries summarize verified Git commits, not a complete account of 
 
 ### 2026-12-12
 
+- Adjusted the value accordion to keep the selected heading in place when another row closes. Files: `src/Value.tsx`, `src/value.css`. Production build passed; desktop and mobile browser interaction requires verification. Vercel deployment status to be verified.
+
 - Added the provided Duolingo final deck PDF and linked it from the Duolingo Code project. Files: `public/files/duolingo-final-deck.pdf`, `src/projects.ts`. Production build passed; Vercel deployment status to be verified.
 
 - Added the user-approved Jet Airways result: Top 5 nationally among 300+ teams at NMIMS Brandstorm, alongside the six decision gates, in `src/projects.ts`. Achievement checked against the user's résumé. Production build passed; Vercel deployment status to be verified.
