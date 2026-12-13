@@ -17,4 +17,4 @@
 
 /* Preserve each scene’s responsive layout within the proof card. */
 @media(max-width:600px){.value-row .value-proof > figure{width:100%;max-width:100%}}
-@media(min-width:1001px){.value-section .value-row .value-proof > figure{width:min(63.75%,330px);max-width:100%}}
+@media(min-width:1001px){.value-section .value-row .value-proof > figure{width:100%;max-width:100%}}
