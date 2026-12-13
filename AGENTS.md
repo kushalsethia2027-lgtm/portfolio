@@ -36,6 +36,8 @@ The following entries summarize verified Git commits, not a complete account of 
 
 ### 2026-12-13
 
+- Removed the value-visual zoom wrapper and restored the original responsive figure layouts after reports of stretching and overflow. Files: `src/Value.tsx`, `src/value.css`. Production build passed; visual verification and Vercel deployment status pending.
+
 - Reduced the five desktop value card visuals by 50% and restored the earlier mobile 50% sizing as requested. File: `src/value.css`. Production build passed; desktop visual and Vercel deployment verification pending.
 
 - Reduced the five mobile value visuals by a further 20% from their previous size. File: `src/value.css`. Production build passed; mobile visual and Vercel deployment verification pending.
