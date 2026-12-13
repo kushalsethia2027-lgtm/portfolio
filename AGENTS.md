@@ -36,6 +36,8 @@ The following entries summarize verified Git commits, not a complete account of 
 
 ### 2026-12-13
 
+- Gave mobile value figures the full available card width and reduced their desktop width by 25% from the previous 85% sizing. File: `src/value.css`. Production build passed; desktop/mobile visual overflow and deployment checks pending.
+
 - Removed the value-visual zoom wrapper after reports of stretching and overflow; constrained figures and reduced mobile copy size without distorting the scene layouts. Files: `src/Value.tsx`, `src/value.css`. Production build passed; visual verification and Vercel deployment status pending.
 
 - Reduced the five desktop value card visuals by 50% and restored the earlier mobile 50% sizing as requested. File: `src/value.css`. Production build passed; desktop visual and Vercel deployment verification pending.
