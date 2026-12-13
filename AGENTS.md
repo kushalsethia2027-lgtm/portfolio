@@ -36,6 +36,8 @@ The following entries summarize verified Git commits, not a complete account of 
 
 ### 2026-12-13
 
+- Reduced the five desktop value card visuals by 50% and restored the earlier mobile 50% sizing as requested. File: `src/value.css`. Production build passed; desktop visual and Vercel deployment verification pending.
+
 - Reduced the five mobile value visuals by a further 20% from their previous size. File: `src/value.css`. Production build passed; mobile visual and Vercel deployment verification pending.
 
 - Reduced the five value card visuals by 50% on mobile using a scaled layout wrapper. Files: `src/Value.tsx`, `src/value.css`. Production build passed; mobile visual and Vercel deployment verification pending.
