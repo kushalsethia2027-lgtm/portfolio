@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 The following entries summarize verified Git commits, not a complete account of earlier work. Commit dates use UTC. Git history contains the exact changes.
 
+### 2026-12-13
+
+- Changed value accordion position correction on touch devices to use native scrolling rather than Lenis. File: `src/Value.tsx`. Production build passed; mobile device verification and deployment status pending.
+
 ### 2026-12-12
 
 - Adjusted the value accordion to keep the selected heading in place when another row closes. Files: `src/Value.tsx`, `src/value.css`. Production build passed; desktop and mobile browser interaction requires verification. Vercel deployment status to be verified.
