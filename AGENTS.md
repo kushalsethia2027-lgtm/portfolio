@@ -36,6 +36,8 @@ The following entries summarize verified Git commits, not a complete account of 
 
 ### 2026-12-13
 
+- Rebalanced desktop value proof and project cards between their prior sizes, with taller visual areas. Files: `src/valueMobile.css`, `src/projects.css`. Production build passed; desktop visual and deployment verification pending.
+
 - Replaced a corrupted P. Obul Reddy logo asset reference with the school’s Instagram profile image supplied by the user. File: `src/education.ts`. Build passed; remote image loading and deployment status need verification.
 
 - Made the desktop value proof box narrower, targeting 50% width with a 700px lower bound to preserve the side-by-side layout. File: `src/valueMobile.css`. Build and visual verification pending.
