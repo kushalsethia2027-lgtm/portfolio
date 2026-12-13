@@ -10,3 +10,7 @@
 
 
 
+
+/* Keep scenes inside the card while reducing their overall footprint. */
+.value-row .value-proof > figure{width:min(85%, 440px);max-width:100%;justify-self:center;align-self:center}
+@media(max-width:600px){.value-row .value-proof > figure{width:85%}.value-row .proof-head{font-size:21px}.value-row .value-proof p{font-size:14px}}
