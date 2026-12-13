@@ -26,3 +26,5 @@
 
 /* Desktop: keep all five value visuals alongside the copy. */
 @media(min-width:801px){.value-section .value-row .value-proof,.value-section .value-row .value-proof:has(.revenue-scene){grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.value-section .value-row .value-proof>figure{min-width:0;max-width:100%;justify-self:end;align-self:start}}
+
+@media(min-width:1001px){.value-section .value-row .value-proof{width:min(100%,max(50%,700px));box-sizing:border-box;margin-inline:auto}}
