@@ -6,3 +6,5 @@
 
 /* Keep browser scroll anchoring from competing with accordion position correction. */
 .value-list { overflow-anchor: none; }
+
+@media(max-width:600px){.value-visual-wrap{width:50%;margin-inline:auto}.value-visual-wrap > figure{zoom:.5;width:200%;max-width:none}}
