@@ -32,3 +32,6 @@
 @media(max-width:700px){.projects-heading h2{font-size:clamp(38px,10vw,68px);letter-spacing:-.045em}.project-collapsed .project-details{display:block}}
 
 @media(max-width:700px){.projects-heading h2{font-size:clamp(54px,10.5vw,150px);letter-spacing:-.055em}}
+
+/* Scale the desktop card footprint while keeping copy readable. */
+@media(min-width:1001px){.projects-stack{width:75%;max-width:1080px}.project-image,.project-placeholder{min-height:368px}.project-card{padding:24px}.project-premise,.project-proof{padding:20px}}

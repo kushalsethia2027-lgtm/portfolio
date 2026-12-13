@@ -36,6 +36,8 @@ The following entries summarize verified Git commits, not a complete account of 
 
 ### 2026-12-13
 
+- Positioned the five value visuals alongside their copy on desktop and reduced desktop project card width to 75% with a smaller image area. Files: `src/valueMobile.css`, `src/projects.css`. Production build passed; desktop layout and deployment verification pending.
+
 - Widened desktop value visuals to their available column width to relieve cramped layouts. File: `src/value.css`. Production build passed; visual and deployment verification pending.
 
 - Gave mobile value figures the full available card width and reduced their desktop width by 25% from the previous 85% sizing. File: `src/value.css`. Production build passed; desktop/mobile visual overflow and deployment checks pending.

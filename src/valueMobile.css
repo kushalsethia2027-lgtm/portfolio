@@ -23,3 +23,6 @@
 
 /* Reduce desktop visual panels while retaining their natural proportions. */
 @media(min-width:1001px){.value-row .value-proof>figure{width:70%;justify-self:center;align-self:start}}
+
+/* Desktop: keep all five value visuals alongside the copy. */
+@media(min-width:801px){.value-section .value-row .value-proof,.value-section .value-row .value-proof:has(.revenue-scene){grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.value-section .value-row .value-proof>figure{min-width:0;max-width:100%;justify-self:end;align-self:start}}
