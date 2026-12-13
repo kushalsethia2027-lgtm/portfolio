@@ -36,6 +36,8 @@ The following entries summarize verified Git commits, not a complete account of 
 
 ### 2026-12-13
 
+- Reduced the five mobile value visuals by a further 20% from their previous size. File: `src/value.css`. Production build passed; mobile visual and Vercel deployment verification pending.
+
 - Reduced the five value card visuals by 50% on mobile using a scaled layout wrapper. Files: `src/Value.tsx`, `src/value.css`. Production build passed; mobile visual and Vercel deployment verification pending.
 
 - Changed value accordion position correction on touch devices to use native scrolling rather than Lenis. File: `src/Value.tsx`. Production build passed; mobile device verification and deployment status pending.
