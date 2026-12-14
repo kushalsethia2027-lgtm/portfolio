@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Added the user-supplied P. Obul Reddy school logo as a locally hosted WebP and updated the education entry. Publication and live image verification follow the GitHub push.
+
+
+### 2026-12-15
+
 - Replaced How I Create Value with the approved black-background boardroom, renamed “What I bring to the table.” Preserved the original room and added the sixth contact chair. Five accessible chair controls open full projector slides with approved capability copy, results and short 3D animations. Mobile uses an enlarged slide below the room. Content is in `src/boardroomContent.ts`; implementation in `src/Value.tsx`, `src/BoardroomGraphic.tsx`, `src/boardroomScene.js`, `src/boardroomScene.d.ts`, `src/boardroom.css`; optimized assets in `public/assets/boardroom/`. Preserved the newer Work in Motion Matrix from the other account. Production build passed. Browser checks covered 320–1440px, all five selections without scroll jumps or overflow, animation frames, live reduced-motion changes, the existing motion toggle and the sixth-chair contact link. User approved GitHub main publication through existing Vercel integration; deployment status is checked separately after push.
 
 ### 2026-12-14
