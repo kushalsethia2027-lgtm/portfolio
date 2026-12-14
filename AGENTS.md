@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Removed the black panels behind the five boardroom visuals with transparent WebGL backgrounds and transparent static fallback assets. Existing motion and reduced-motion behavior are retained. Deployment status to be checked after push.
+
+
+### 2026-12-15
+
 - Changed boardroom chair selection to update the projector in place instead of automatically enlarging it. The optional full-story control remains available; mobile behavior is unchanged. GitHub deployment status to be checked after push.
 
 

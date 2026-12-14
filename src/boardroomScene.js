@@ -4,8 +4,8 @@ import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
 
 // Render only the selected scene, for seven seconds. No global ticker or scroll listeners.
 export function mountBoardroomScene(host,kind){
- const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'low-power'});
- renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));renderer.setClearColor(0x0c0c0c);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.82;
+ const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});
+ renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));renderer.setClearColor(0x000000,0);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.82;
  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(34,1,.1,100);camera.position.set(3,2.7,5.6);camera.lookAt(0,1,0);
  const environment=new RoomEnvironment(),pmrem=new THREE.PMREMGenerator(renderer),env=pmrem.fromScene(environment,.04);scene.environment=env.texture;scene.environmentIntensity=.75;environment.dispose();pmrem.dispose();
  const silver=new THREE.MeshStandardMaterial({color:0xc7d5e5,metalness:.95,roughness:.22}),blue=new THREE.MeshPhysicalMaterial({color:0x086af7,metalness:.45,roughness:.14,clearcoat:1}),graphite=new THREE.MeshStandardMaterial({color:0x1b2230,metalness:.7,roughness:.35}),glass=new THREE.MeshPhysicalMaterial({color:0x287bff,roughness:.08,transparent:true,opacity:.28,depthWrite:false,side:THREE.DoubleSide}),white=new THREE.MeshStandardMaterial({color:0xe9f3ff,metalness:.35,roughness:.22});
