@@ -34,6 +34,8 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-14
 
+- Removed matrix heading size overrides in `src/projectMatrix.css` to restore the original Work in Motion responsive font sizing and line height. All heading words share the same size and wrap naturally. CSS-only change, publishing through GitHub to Vercel.
+
 - Replaced the stacked projects with the approved Work in Motion Matrix in `src/Projects.tsx` and `src/projectMatrix.css`. Preserved original heading font, existing links and other sections. Updated project copy and Duolingo's 384-team result. Certificate buttons await uploads. Desktop and mobile checks passed with four projects and no horizontal overflow. Production build passed. User approved publication through GitHub main to Vercel.
 
 
