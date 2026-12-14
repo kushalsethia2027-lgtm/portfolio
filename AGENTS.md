@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Replaced the closing bio placeholder with the user-approved third-person profile. Deployment status to be checked after push.
+
+
+### 2026-12-15
+
 - Renamed Work in Motion matrix axes to Strategy Projects and Business & Operations at the user's request; project positions and content remain unchanged. Deployment status to be checked after push.
 
 
