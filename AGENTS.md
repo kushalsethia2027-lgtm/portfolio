@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Replaced the education timeline with a horizontal curved dotted pathway, progressing through four chronological stops as the visitor scrolls down. Preserved the existing education copy, anchor and Lenis lifecycle. Removed the abandoned car draft and its added dependencies. Files: `src/Education.tsx`, `src/education.css`. Production build passed. Desktop 1440×900 and mobile 390×844 browser checks found no page errors or horizontal page overflow. Reduced-motion and paused mode show a normal flowing list. Publication pending.
+
+
+### 2026-12-15
+
 - Replaced the closing bio placeholder with the user-approved third-person profile. Deployment status to be checked after push.
 
 
