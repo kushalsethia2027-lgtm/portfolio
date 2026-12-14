@@ -32,6 +32,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ## Change log
 
+### 2026-12-14
+
+- Replaced the stacked projects with the approved Work in Motion Matrix in `src/Projects.tsx` and `src/projectMatrix.css`. Preserved original heading font, existing links and other sections. Updated project copy and Duolingo's 384-team result. Certificate buttons await uploads. Desktop and mobile checks passed with four projects and no horizontal overflow. Production build passed. User approved publication through GitHub main to Vercel.
+
+
 The following entries summarize verified Git commits, not a complete account of earlier work. Commit dates use UTC. Git history contains the exact changes.
 
 ### 2026-12-13
