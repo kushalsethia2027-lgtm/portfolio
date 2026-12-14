@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Changed boardroom chair selection to update the projector in place instead of automatically enlarging it. The optional full-story control remains available; mobile behavior is unchanged. GitHub deployment status to be checked after push.
+
+
+### 2026-12-15
+
 - Added the user-supplied P. Obul Reddy school logo as a locally hosted WebP and updated the education entry. Publication and live image verification follow the GitHub push.
 
 

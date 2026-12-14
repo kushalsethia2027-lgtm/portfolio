@@ -9,7 +9,7 @@ export function Value({paused}:{paused:boolean}) {
  const [active,setActive]=useState(0),[expanded,setExpanded]=useState(false),[replay,setReplay]=useState(0),[visible,setVisible]=useState(false);
  const root=useRef<HTMLElement>(null);const slide=boardroomSlides[active];
  useEffect(()=>{const observer=new IntersectionObserver(([entry])=>setVisible(entry.isIntersecting),{rootMargin:'100px'});if(root.current)observer.observe(root.current);return()=>observer.disconnect()},[]);
- const select=(i:number)=>{setActive(i);setExpanded(true);setReplay(n=>n+1)};
+ const select=(i:number)=>{setActive(i);setExpanded(false);setReplay(n=>n+1)};
  const contact=(event:React.MouseEvent<HTMLAnchorElement>)=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;const target=document.getElementById('contact');if(target){event.preventDefault();scrollToPosition(window.scrollY+target.getBoundingClientRect().top,paused)}};
  return <section ref={root} id="value" className={'boardroom-section'+(paused?' boardroom-still':'')} aria-labelledby="boardroom-heading">
   <header className="boardroom-heading"><p>FIVE CAPABILITIES. ONE SEAT AT YOUR TABLE.</p><h2 id="boardroom-heading">WHAT I BRING <br/>TO THE TABLE<span>.</span></h2><div>Select a seat. See what I bring.</div></header>
