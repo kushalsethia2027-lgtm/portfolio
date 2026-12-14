@@ -17,7 +17,7 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 - Repository: `kushalsethia2027-lgtm/portfolio`; main branch: `main`.
 - React, TypeScript and Vite. Run `npm install` or `npm ci`, then `npm run build`. The build output is `dist`.
 - Main source is under `src/`; public assets are under `public/assets/`.
-- `src/content.ts` holds hero copy and links; `src/Marquee.tsx` contains the moving image rows; `src/Value.tsx` contains the value accordion; `src/Education.tsx` and `src/CameraRoll.tsx` render the education and camera-roll sections. Check the latest source for current behavior.
+- `src/content.ts` holds hero copy and links; `src/Marquee.tsx` contains the moving image rows; `src/Value.tsx` contains the interactive boardroom; `src/Education.tsx` and `src/CameraRoll.tsx` render the education and camera-roll sections. Check the latest source for current behavior.
 - The desired hero line is “I find where growth gets stuck and help move it forward.” without a dash between “stuck” and “and”.
 - The Unwind After Nine marquee card should match the dimensions of the other cards. The user selected the newer stall photo in `public/assets/marquee/unwind-stall1.jpg`, cropped from the top.
 - The user reported mobile image-row glitches and the page jumping to the top when a value card opens. Changes addressing those issues are in the repository; verify on a real mobile device when possible.
@@ -31,6 +31,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 - The former Pioneer image-row card is now the alliantgroup team card; Jet Airways uses the provided project video. Both videos are muted, loop, pause off-screen and respect the motion control.
 
 ## Change log
+
+### 2026-12-15
+
+- Replaced How I Create Value with the approved black-background boardroom, renamed “What I bring to the table.” Preserved the original room and added the sixth contact chair. Five accessible chair controls open full projector slides with approved capability copy, results and short 3D animations. Mobile uses an enlarged slide below the room. Content is in `src/boardroomContent.ts`; implementation in `src/Value.tsx`, `src/BoardroomGraphic.tsx`, `src/boardroomScene.js`, `src/boardroomScene.d.ts`, `src/boardroom.css`; optimized assets in `public/assets/boardroom/`. Preserved the newer Work in Motion Matrix from the other account. Production build passed. Browser checks covered 320–1440px, all five selections without scroll jumps or overflow, animation frames, live reduced-motion changes, the existing motion toggle and the sixth-chair contact link. User approved GitHub main publication through existing Vercel integration; deployment status is checked separately after push.
 
 ### 2026-12-14
 
@@ -93,3 +97,4 @@ The following entries summarize verified Git commits, not a complete account of 
 - `8561377`: commit titled “Fix corrupted approved portrait asset.” Inspect the diff for exact scope.
 - Earlier photo framing commits `501aa8a`, `285150a`, and `fd78219` were superseded by the later photo replacement above.
 - This guide was added to share verified context and establish the ongoing change-log process.
+

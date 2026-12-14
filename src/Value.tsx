@@ -1,15 +1,31 @@
-import VentureStall from './VentureStall';
-import PerformanceStore from './PerformanceStore';
-import WeekCalendar from './WeekCalendar';
-import ContactBook from './ContactBook';
-import Conversion from './Conversion';
-import {useState} from 'react';
-import {flushSync} from 'react-dom';
+import {useEffect,useRef,useState} from 'react';
+import {ArrowUpRight,Maximize2,Minimize2,RotateCcw} from 'lucide-react';
+import {boardroomSlides} from './boardroomContent';
+import BoardroomGraphic from './BoardroomGraphic';
 import {scrollToPosition} from './smoothScroll';
-import {motion} from 'framer-motion';
-import './value.css';
-const rows=[['Revenue growth','Delivered $30M+ in tax-credit revenue','A good opportunity is only valuable if it converts.','I helped move tax-credit opportunities from qualification through cross-functional GTM execution.','The commercial result: $30M+ in revenue.'],['Account reactivation','Reactivated dormant accounts','“Dormant” didn’t mean “done.”','I went back to clients inactive for 2–3 years with a reason to talk again.','45% were reactivated, generating $8M+.'],['Process improvement','Cut repetitive work by 50%','The team needed time back, not another spreadsheet.','At Pioneer, I helped automate the CRM and sales-funnel work that kept repeating.','50% less repetitive work. 8+ hours saved every week.'],['Performance analysis','Made store performance easier to act on','The variance wasn’t the answer. It was the clue.','At Jewelbox, I dug into AOP versus actuals across 10+ stores and isolated 15+ drivers, making performance easier to explain and act on.',''],['Venture building','Built an omnichannel venture to ₹2.5L+ revenue','The quickest way to test an idea? Put it in front of a customer.','With Unwind After Nine, I tested products, acquisition and physical selling in the real world.','The venture reached ₹2.5L+ in revenue at 42% gross margin.']];
-function Row({row,index,paused,open,onSelect}:{row:string[],index:number,paused:boolean,open:boolean,onSelect:(index:number,summary:HTMLElement)=>void}){return <motion.details initial={paused ? false : {opacity:0,y:30}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:0.15}} animate={paused ? {opacity:1,y:0} : undefined} transition={{duration:paused ? 0 : 0.7,delay:paused ? 0 : index*0.1,ease:[0.25,0.1,0.25,1]}} open={open} className="value-row"><summary onClick={e=>{e.preventDefault();onSelect(index,e.currentTarget);}}><span className="value-number">0{index+1}</span><span className="value-copy"><strong>{row[1]}</strong><span>{row[0]}</span></span><span className="value-plus" aria-hidden="true">+</span></summary><div className="value-proof"><div><strong className="proof-head">{row[2]}</strong><p>{row[3]}</p>{row[4]&&<p><strong>{row[4]}</strong></p>}</div>{open&&(index===0?<Conversion paused={paused}/>:index===1?<ContactBook paused={paused}/>:index===2?<WeekCalendar paused={paused}/>:index===3?<PerformanceStore paused={paused}/>:<VentureStall paused={paused}/>)}</div></motion.details>}
-export function Value({paused}:{paused:boolean}){const [active,setActive]=useState<number|null>(null);const select=(index:number,summary:HTMLElement)=>{const before=summary.getBoundingClientRect().top;flushSync(()=>setActive(current=>current===index?null:index));const delta=summary.getBoundingClientRect().top-before;if(Math.abs(delta)>1){if(window.matchMedia("(pointer: coarse)").matches)window.scrollBy({top:delta,behavior:"instant"});else scrollToPosition(window.scrollY+delta,true);}};return <section id="value" className="value-section"><h2>HOW I<br/>CREATE VALUE</h2><p className="value-intro">Clear thinking. Decisive action. Measurable impact.</p><div className="value-list">{rows.map((r,i)=><Row key={i} row={r} index={i} paused={paused} open={active===i} onSelect={select}/>)}</div></section>}
+import './boardroom.css';
 
-
+export function Value({paused}:{paused:boolean}) {
+ const [active,setActive]=useState(0),[expanded,setExpanded]=useState(false),[replay,setReplay]=useState(0),[visible,setVisible]=useState(false);
+ const root=useRef<HTMLElement>(null);const slide=boardroomSlides[active];
+ useEffect(()=>{const observer=new IntersectionObserver(([entry])=>setVisible(entry.isIntersecting),{rootMargin:'100px'});if(root.current)observer.observe(root.current);return()=>observer.disconnect()},[]);
+ const select=(i:number)=>{setActive(i);setExpanded(true);setReplay(n=>n+1)};
+ const contact=(event:React.MouseEvent<HTMLAnchorElement>)=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;const target=document.getElementById('contact');if(target){event.preventDefault();scrollToPosition(window.scrollY+target.getBoundingClientRect().top,paused)}};
+ return <section ref={root} id="value" className={'boardroom-section'+(paused?' boardroom-still':'')} aria-labelledby="boardroom-heading">
+  <header className="boardroom-heading"><p>FIVE CAPABILITIES. ONE SEAT AT YOUR TABLE.</p><h2 id="boardroom-heading">WHAT I BRING <br/>TO THE TABLE<span>.</span></h2><div>Select a seat. See what I bring.</div></header>
+  <div className={'boardroom-stage'+(expanded?' boardroom-expanded':'')}>
+   <img className="boardroom-room" src="/assets/boardroom/room.webp" width="1586" height="992" alt="The walnut boardroom table, five capability chairs and your sixth chair at the near end" loading="lazy" decoding="async"/>
+   <div className="boardroom-mobile-projection" aria-hidden="true"><span>0{active+1} / 05</span><strong>{slide.label}</strong><img src={'/assets/boardroom/'+slide.id+'.webp'} alt="" width="64" height="64"/></div>
+   <div className="boardroom-screen-shell"><article id="boardroom-screen" className="boardroom-screen" aria-labelledby="boardroom-slide-title">
+    <header><span className="boardroom-slide-index">0{active+1} / 05</span><span>{slide.label}</span><button type="button" className="boardroom-expand" onClick={()=>setExpanded(v=>!v)} aria-label={expanded?'Reduce projector screen':'Enlarge projector screen'} aria-expanded={expanded}>{expanded?<Minimize2 size={14}/>:<Maximize2 size={14}/>}</button></header>
+    <div className="boardroom-slide-body"><div className="boardroom-slide-copy"><h3 id="boardroom-slide-title">{slide.headline}</h3><p>{slide.body}</p><span className="boardroom-evidence">{slide.source}</span></div><BoardroomGraphic kind={slide.id} alt={slide.alt} paused={paused} visible={visible} replay={replay}/></div>
+    <div className="boardroom-metrics" style={{'--metric-count':slide.metrics.length} as React.CSSProperties}>{slide.metrics.map(([value,label])=><div key={label}><strong>{value}</strong><span>{label}</span></div>)}</div>
+    <footer><span>KUSHAL SETHIA</span><button type="button" className="boardroom-story" onClick={()=>setExpanded(v=>!v)} aria-expanded={expanded}>{expanded?'Back to the room':'Read the full story'} <ArrowUpRight size={12}/></button><button type="button" onClick={()=>setReplay(n=>n+1)} disabled={paused} aria-label="Replay capability graphic"><RotateCcw size={12}/> Replay</button></footer>
+   </article></div>
+   <div className="boardroom-seats" role="group" aria-label="Choose a boardroom chair">{boardroomSlides.map((item,i)=><button type="button" key={item.id} className={'boardroom-seat'+(active===i?' selected':'')} style={{left:item.seat.x+'%',top:item.seat.y+'%'}} onClick={()=>select(i)} aria-pressed={active===i} aria-controls="boardroom-screen" aria-label={'Chair '+(i+1)+': '+item.label}><span className="boardroom-seat-number">0{i+1}</span><span className="boardroom-seat-name">{item.label}</span></button>)}</div>
+   <a className="boardroom-your-seat" href="#contact" onClick={contact}><span>YOUR SEAT</span><strong>Pull up a chair. <br/>Let’s talk. <ArrowUpRight size={16}/></strong></a>
+   <div className="boardroom-selector" role="group" aria-label="Projector slide selection">{boardroomSlides.map((item,i)=><button type="button" key={item.id} onClick={()=>select(i)} aria-pressed={active===i} aria-controls="boardroom-screen"><img src={'/assets/boardroom/'+item.id+'.webp'} alt="" width="64" height="64" loading="lazy" decoding="async"/><span><small>0{i+1}</small>{item.short}</span></button>)}</div>
+  </div><p className="boardroom-mobile-hint">Tap a chair or choose a capability to change the screen.</p>
+  <span className="boardroom-announcement" aria-live="polite">{slide.label}: {slide.headline}</span>
+ </section>
+}
