@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-16
 
+- Fixed cropped matrix illustrations by replacing cover sizing with contain and removing the negative right inset. Widened the artwork area and narrowed the copy column for natural wrapping. Transparent images remain right-aligned with no left fade. File: `src/projectMatrix.css`. Production build passed; browser checks at 1440, 1051, 1024, 390 and 320px confirmed image loading, no copy clipping or page overflow. Desktop checks assert entire image boxes stay within cells and separate from text; screenshot inspected. Publishing through GitHub main; live deployment checked separately.
+
+### 2026-12-16
+
 - Removed the desktop matrix artwork’s left-edge gradient mask so transparent illustrations display clearly without dark fading. File: `src/projectMatrix.css`. Production build and browser checks at 1440, 1051, 1024, 390 and 320px passed with all images loaded, no copy clipping, horizontal overflow or runtime errors. Desktop screenshot inspected. Publishing through GitHub main; deployment checked separately.
 
 ### 2026-12-16
