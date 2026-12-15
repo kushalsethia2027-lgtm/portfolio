@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Kept education all education card content at full opacity throughout the scroll so all cards retain consistent colour. File: `src/Education.tsx`. Production build passed; approved for publication, Vercel status pending.
+
+### 2026-12-15
+
 - Kept achievement bullets within consistent card padding during reveal by replacing vertical movement with a fade. File: `src/Education.tsx`. Production build passed; browser measurements confirm consistent programme-to-first-bullet spacing at desktop and mobile widths. Approved for publication; Vercel status pending.
 
 ### 2026-12-15

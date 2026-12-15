@@ -35,11 +35,7 @@ export function Education({paused}:{paused:boolean}){
     if(distance()<1){entries.forEach(el=>el.classList.add('is-active'));gsap.set(route,{strokeDasharray:'none',strokeDashoffset:0});return;}
     const reveals=entries.map(el=>{
      const tl=gsap.timeline({paused:true});
-     tl.fromTo(el.querySelector('.edu-logo'),{opacity:.35},{opacity:1,duration:.6,ease:'power3.out'},0)
-      .fromTo(el.querySelector('.edu-title'),{opacity:.6},{opacity:1,duration:.6,ease:'power3.out'},0)
-      .fromTo(el.querySelector('.edu-programme'),{opacity:.6},{opacity:1,duration:.6,ease:'power3.out'},.08)
-      .fromTo(el.querySelectorAll('.edu-pointer'),{opacity:.6},{opacity:1,duration:.6,stagger:.1,ease:'power3.out'},.16)
-      .to(el.querySelector('.edu-node'),{scale:1.35,duration:.2},0).to(el.querySelector('.edu-node'),{scale:1,duration:.2},.2);
+     tl.to(el.querySelector('.edu-node'),{scale:1.35,duration:.2},0).to(el.querySelector('.edu-node'),{scale:1,duration:.2},.2);
      return tl;
     });
     const state={progress:0};
