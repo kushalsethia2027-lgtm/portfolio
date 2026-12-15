@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Reduced gaps around the about, boardroom, matrix and education sections; hid the desktop boardroom selector while retaining chair controls and mobile selector; changed the education background to black. Files: `src/style.css`, `src/boardroom.css`, `src/projectMatrix.css`, `src/education.css`. Production build passed; visual verification pending. Approved for publication; deployment status to be checked.
+
+### 2026-12-15
+
 - Corrected horizontal education route fill to use the measured SVG path length and scroll progress in `src/Education.tsx` and `src/education.css`. Production build passed; visual verification pending. Publishing through GitHub; Vercel status to be checked.
 
 ### 2026-12-15
