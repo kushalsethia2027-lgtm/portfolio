@@ -12,3 +12,6 @@
  .matrix-copy dt{font-size:11px}.matrix-copy dd{font-size:13px;line-height:1.3}.matrix-copy .matrix-result{font-size:14px}
  .matrix-links{margin-top:12px;gap:7px}.matrix-links a,.matrix-links button{font-size:10px;padding:7px 10px}
 }
+/* Match the boardroom display heading. */
+.matrix-section .projects-heading h2{font-size:clamp(52px,6.6vw,100px);line-height:.9}
+@media(max-width:800px){.matrix-section .projects-heading h2{font-size:clamp(45px,10.5vw,83px)}}

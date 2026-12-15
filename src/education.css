@@ -50,3 +50,5 @@
 
 /* Reference logos are white artwork with transparent backgrounds. */
 .edu-logo img[src$="masters-reference.webp"],.edu-logo img[src$="osmania-reference.webp"]{filter:brightness(0);mix-blend-mode:normal}
+.education-section h2{font-size:clamp(52px,6.6vw,100px);line-height:.9}
+@media(max-width:800px){.education-section h2{font-size:clamp(45px,10.5vw,83px)}}
