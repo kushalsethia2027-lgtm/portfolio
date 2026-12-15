@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-16
 
+- Slightly enlarged the complete matrix illustrations: widened desktop artwork area from 53% to 58%, allowed copy to wrap at 40% width, and increased minimum cell height to 320px. Tablet/mobile artwork height increased to 240/260px. Kept contain sizing, no transforms, no negative desktop insets and no shading. File: `src/projectMatrix.css`. Production build passed; screenshots inspected at 1440 and 390px. Browser checks at 1440, 1051, 1024, 390 and 320px passed, including desktop image containment and separation from text. Publishing through GitHub main; deployment checked separately.
+
+### 2026-12-16
+
 - Fixed cropped matrix illustrations by replacing cover sizing with contain and removing the negative right inset. Widened the artwork area and narrowed the copy column for natural wrapping. Transparent images remain right-aligned with no left fade. File: `src/projectMatrix.css`. Production build passed; browser checks at 1440, 1051, 1024, 390 and 320px confirmed image loading, no copy clipping or page overflow. Desktop checks assert entire image boxes stay within cells and separate from text; screenshot inspected. Publishing through GitHub main; live deployment checked separately.
 
 ### 2026-12-16
