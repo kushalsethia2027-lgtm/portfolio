@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Combined Masters’ Union scholarship details into one bullet and added the user-provided CommerceX role and events result as the third bullet. File: `src/education.ts`. Production build passed; approved for publication, Vercel status pending.
+
+### 2026-12-15
+
 - Kept education programme labels at a consistent distance from the location while retaining their fade reveal. File: `src/Education.tsx`. Production build passed; approved for publication, Vercel status pending.
 
 ### 2026-12-15
