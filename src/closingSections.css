@@ -16,3 +16,6 @@
 /* Tighten the transition into the contact section. */
 .press-keys{padding-top:48px}
 @media(max-width:700px){.press-keys{padding-top:40px}}
+
+/* Match the centred Work in Motion display heading. */
+.camera-roll header{text-align:center}.camera-roll h2{font-family:inherit;font-weight:900;letter-spacing:-.055em;line-height:.9}
