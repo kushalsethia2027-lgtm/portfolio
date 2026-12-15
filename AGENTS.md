@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Reduced education card width, typography and internal spacing while keeping text readable; preserved horizontal scrolling. File: `src/education.css`. Production build passed. Desktop and mobile screenshots checked; horizontal scrolling can show partial cards between stops. Approved for publication; deployment status pending.
+
+### 2026-12-15
+
 - Reduced gaps around the about, boardroom, matrix and education sections; hid the desktop boardroom selector while retaining chair controls and mobile selector; changed the education background to black. Files: `src/style.css`, `src/boardroom.css`, `src/projectMatrix.css`, `src/education.css`. Production build passed; visual verification pending. Approved for publication; deployment status to be checked.
 
 ### 2026-12-15

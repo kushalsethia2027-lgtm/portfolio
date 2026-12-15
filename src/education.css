@@ -29,3 +29,14 @@
 .edu-body{color:#0c0c0c}.edu-year{color:#aeb4bf}.is-active .edu-year,.edu-still .edu-year{color:#fff}.edu-node{background:#0c0c0c;border-color:#9ca3af}.edu-entry.is-active .edu-node,.edu-still .edu-node{background:#fff;border-color:#fff}.edu-route path{stroke:#555d6a}.edu-route .edu-route-fill{stroke:#7ca3ff}
 @media(prefers-reduced-motion:reduce){.edu-year{color:#fff}.edu-node{background:#fff;border-color:#fff}}
 @media(max-width:600px){.education-section{padding-top:32px}}
+/* Compact education cards while keeping small text legible. */
+.edu-list{gap:24px;padding-top:86px}
+.edu-entry{flex-basis:min(310px,80vw);width:min(310px,80vw)}
+.edu-body{min-height:0;padding:16px;border-radius:14px}
+.edu-year{font-size:18px;margin-bottom:10px}
+.edu-logo,.edu-logo img{max-width:100%}.edu-logo{width:38px;height:38px;border-radius:10px;margin-bottom:10px;font-size:12px}
+.edu-title{font-size:20px;line-height:1.15;margin-bottom:7px}.edu-title>span{font-size:14px;margin-top:4px}
+.edu-programme{font-size:14px;line-height:1.35;margin-bottom:10px}
+.edu-body ul{display:flex;flex-direction:column;gap:5px}.edu-pointer{font-size:13px;line-height:1.35;padding:6px 8px;gap:7px;border-radius:9px}
+.edu-node{top:-43px}.edu-route{height:86px}
+@media(max-width:600px){.edu-list{gap:18px;padding-top:86px}.edu-entry{flex-basis:min(280px,78vw);width:min(280px,78vw)}.edu-body{display:block;padding:14px}.edu-logo{width:38px;height:38px;margin-bottom:10px}.edu-title{font-size:19px}.edu-title>span{font-size:14px}.edu-programme{font-size:14px;margin:8px 0}.edu-pointer{font-size:13px;padding:6px 8px}.edu-node{top:-43px}.edu-route{height:86px}}
