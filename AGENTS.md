@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Adapted the education timeline to a horizontal scroll journey with a curved progress path while retaining the original cards, node animation and content reveals. Files: `src/Education.tsx`, `src/education.css`. Production build passed; browser verification pending. Approved for publication; Vercel deployment status to be checked.
+
+### 2026-12-15
+
 - Restored the original vertical education timeline, scroll-following fill, expanding nodes and content reveals in `src/Education.tsx` and `src/education.css`, retaining the current education data. Production build passed; browser verification pending. Publishing through GitHub; deployment status to be checked.
 
 ### 2026-12-15

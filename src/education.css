@@ -19,3 +19,8 @@
 .education-section{padding-bottom:32px}
 .edu-list{padding-bottom:16px}
 @media(max-width:600px){.education-section{padding-bottom:24px}.edu-list{padding-bottom:12px}}
+
+/* Horizontal education journey */
+.education-section{overflow:hidden;padding-bottom:48px}.edu-inner{max-width:none}.education-section h2{margin-bottom:45px}.edu-timeline{overflow:hidden;padding:0 0 35px}.edu-list{display:flex;gap:40px;width:max-content;padding:105px 40px 20px;will-change:transform}.edu-entry{display:block;flex:0 0 min(540px,75vw);width:min(540px,75vw);padding:0;margin:0}.edu-entry:last-child{margin:0}.edu-node{top:-53px;left:0}.edu-year{margin:0 0 18px}.edu-route{position:absolute;left:0;top:0;width:100%;height:105px;overflow:visible}.edu-route path{fill:none;stroke:#e0e1e6;stroke-width:3;vector-effect:non-scaling-stroke}.edu-route .edu-route-fill{stroke:#194cff;stroke-dasharray:1;stroke-dashoffset:1}.edu-body{min-height:300px}.edu-still .edu-timeline{overflow:visible}.edu-still .edu-list{width:auto;flex-wrap:wrap;transform:none!important}.edu-still .edu-route-fill{stroke-dashoffset:0}.edu-still .edu-entry{flex:1 1 420px}.edu-still .edu-node{background:#0c0c0c}
+@media(max-width:600px){.education-section{padding-left:20px;padding-right:20px}.edu-list{gap:24px;padding:100px 16px 16px}.edu-entry{display:block;flex:0 0 min(320px,80vw);width:min(320px,80vw);padding:0;margin:0}.edu-node{left:0;top:-49px}.edu-body{display:grid;min-height:0}.edu-route{height:100px}.edu-year{margin-bottom:16px}}
+@media(prefers-reduced-motion:reduce){.edu-timeline{overflow:visible}.edu-list{width:auto;flex-wrap:wrap;transform:none!important}.edu-entry{flex:1 1 320px}.edu-route-fill{stroke-dashoffset:0!important}}
