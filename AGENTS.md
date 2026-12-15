@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Kept achievement bullets within consistent card padding during reveal by replacing vertical movement with a fade. File: `src/Education.tsx`. Production build passed; browser measurements confirm consistent programme-to-first-bullet spacing at desktop and mobile widths. Approved for publication; Vercel status pending.
+
+### 2026-12-15
+
 - Combined Masters’ Union scholarship details into one bullet and added the user-provided CommerceX role and events result as the third bullet. File: `src/education.ts`. Production build passed; approved for publication, Vercel status pending.
 
 ### 2026-12-15
