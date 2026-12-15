@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-16
 
+- Removed the baked-in backgrounds from all four matrix illustrations with transparent WebP assets; enlarged and right-aligned artwork to the desktop cell edges, allowing copy to wrap in a protected left column. Mobile retains stacked readable content and right-aligned transparent artwork. Files: `src/projectMatrix.css`, `src/Projects.tsx`, `public/assets/projects/{duolingo,jet,nimantran,cardiq}.webp`. Production build passed. Browser checks at 1440, 1051, 1024, 390 and 320px confirm all images load, no copy clipping, horizontal overflow or runtime errors; desktop/mobile screenshots inspected. Publishing through GitHub main; Vercel status checked separately.
+
+### 2026-12-16
+
 - Revised matrix artwork to fill and blend into the right side of each desktop quadrant with a dark overlay protecting full text. Preserved published matrix dimensions: 604.34px height at 1440px, mobile unchanged at 2367.75px. File: `src/projectMatrix.css`. Browser checks confirm image loading and no horizontal overflow at 1440px and 390px. Regenerated all four illustrations as square compositions with complete subjects and no embedded headings, using contain sizing to avoid cropping. Updated WebP assets and image dimensions in `src/Projects.tsx`. Desktop screenshot confirms the same 604.34px matrix height. User approved the actual browser preview. Production build passed; approved for publication through GitHub/Vercel.
 
 ### 2026-12-16
