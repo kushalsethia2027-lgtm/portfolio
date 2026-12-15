@@ -24,12 +24,30 @@ export function Education({paused}:{paused:boolean}){
   resizeObserver.observe(document.body);
   window.addEventListener('orientationchange',refresh);
   document.fonts.ready.then(()=>{if(!disposed)refresh();});
-  return()=>{disposed=true;cancelAnimationFrame(refreshFrame);resizeObserver.disconnect();window.removeEventListener('scroll',update);window.removeEventListener('orientationchange',refresh);gsap.ticker.remove(tick);setSmoothScroll(null);lenis.destroy();};
+  const ctx=gsap.context(()=>{
+   const list=root.current!.querySelector<HTMLOListElement>('.edu-list')!;
+   const entries=Array.from(list.querySelectorAll<HTMLElement>('.edu-entry'));
+   const fill=root.current!.querySelector('.edu-fill'),tip=root.current!.querySelector('.edu-tip');
+   const reveals=entries.map(el=>{
+    const timeline=gsap.timeline({paused:true});
+    timeline.fromTo(el.querySelector('.edu-logo'),{opacity:.35,y:24},{opacity:1,y:0,duration:.6,ease:'power3.out'},0)
+     .fromTo(el.querySelector('.edu-title'),{y:24},{y:0,duration:.6,ease:'power3.out'},0)
+     .fromTo(el.querySelector('.edu-programme'),{y:24},{y:0,duration:.6,ease:'power3.out'},.08)
+     .fromTo(el.querySelectorAll('.edu-pointer'),{y:16},{y:0,duration:.6,stagger:.1,ease:'power3.out'},.16)
+     .fromTo(el.querySelectorAll('.edu-star'),{scale:0,rotation:90},{scale:1,rotation:0,duration:.6,stagger:.1,ease:'power3.out'},.16)
+     .to(el.querySelector('.edu-node'),{scale:1.25,duration:.175,ease:'power3.out'},0)
+     .to(el.querySelector('.edu-node'),{scale:1,duration:.175,ease:'power3.out'},.175);
+    return timeline;
+   });
+   const state={progress:0};
+   const render=()=>{
+    gsap.set(fill,{scaleY:state.progress});gsap.set(tip,{y:list.offsetHeight*state.progress});
+    entries.forEach((el,i)=>{const active=state.progress*list.offsetHeight>=el.offsetTop+8; if(el.classList.contains('is-active')!==active){el.classList.toggle('is-active',active);active?reveals[i].play():reveals[i].reverse();}});
+   };
+   gsap.to(state,{progress:1,ease:'none',onUpdate:render,scrollTrigger:{trigger:list,start:'top 60%',end:'clamp(bottom 70%)',scrub:.6,invalidateOnRefresh:true}});
+   ScrollTrigger.refresh();
+  },root);
+  return()=>{disposed=true;cancelAnimationFrame(refreshFrame);resizeObserver.disconnect();window.removeEventListener('scroll',update);window.removeEventListener('orientationchange',refresh);ctx.revert();root.current?.querySelectorAll('.is-active').forEach(el=>el.classList.remove('is-active'));gsap.ticker.remove(tick);setSmoothScroll(null);lenis.destroy();};
  },[paused]);
- return <section ref={root} id="edu" className={'education-section'+(paused?' edu-still':'')} aria-labelledby="edu-heading"><EducationPath paused={paused}/></section>;
-}
-function EducationPath({paused}:{paused:boolean}){
- const viewport=useRef<HTMLDivElement>(null),track=useRef<HTMLDivElement>(null);
- useLayoutEffect(()=>{if(paused||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const ctx=gsap.context(()=>{const distance=()=>Math.max(0,track.current!.scrollWidth-viewport.current!.clientWidth);const timeline=gsap.timeline({scrollTrigger:{trigger:viewport.current,start:'top top',end:()=>'+='+Math.max(1600,distance()*1.3),pin:true,scrub:.7,invalidateOnRefresh:true}});timeline.to(track.current,{x:()=>-distance(),ease:'none',duration:1},0);timeline.fromTo('.edu-path-reveal',{strokeDashoffset:1},{strokeDashoffset:0,ease:'none',duration:1},0);timeline.to('.edu-stop-dot',{backgroundColor:'#a878ed',borderColor:'#a878ed',stagger:{each:.25},duration:.01},0);},viewport);return()=>ctx.revert()},[paused]);
- return <div className="edu-viewport" ref={viewport}><header className="edu-heading"><div><span className="edu-eyebrow">THE LEARNING JOURNEY</span><h2 id="edu-heading">Where I picked it up<span>.</span></h2></div><p>Four chapters. Still learning.<span>Scroll to follow the path →</span></p></header><div className="edu-track-window"><div ref={track} className="edu-horizontal-track"><svg className="edu-path" viewBox="0 0 1800 160" preserveAspectRatio="none" aria-hidden="true"><defs><mask id="edu-progress-mask" maskUnits="userSpaceOnUse" x="-20" y="-100" width="1840" height="360"><path className="edu-path-reveal" pathLength="1" d="M 80 80 C 230 -20 380 -20 530 80 S 830 180 980 80 S 1280 -20 1430 80 L 1720 80"/></mask></defs><path d="M 80 80 C 230 -20 380 -20 530 80 S 830 180 980 80 S 1280 -20 1430 80 L 1720 80"/><path className="edu-path-progress" mask="url(#edu-progress-mask)" d="M 80 80 C 230 -20 380 -20 530 80 S 830 180 980 80 S 1280 -20 1430 80 L 1720 80"/></svg><ol className="edu-stops">{[...education].reverse().map((e,i)=><li className="edu-stop" key={e.title}><div className="edu-stop-marker"><span className="edu-stop-dot"/><span className="edu-stop-number">0{i+1}</span><span className="edu-year">{e.year.replace(' →',' — PRESENT')}</span></div><article><div className="edu-school-logo">{e.logo&&<img src={e.logo} alt="" onError={event=>{event.currentTarget.style.display='none'}}/>}</div><h3>{e.title}<span>{e.place}</span></h3><p>{e.programme}</p><ul>{e.pointers.map(p=><li key={p}><span aria-hidden="true">✦</span>{p}</li>)}</ul></article></li>)}</ol></div></div></div>;
+ return <section ref={root} id="edu" className={'education-section'+(paused?' edu-still':'')} aria-labelledby="edu-heading"><div className="edu-inner"><h2 id="edu-heading">Where I<br/>picked it up<span className="edu-period">.</span></h2><div className="edu-timeline"><div className="edu-track" aria-hidden="true"><div className="edu-fill"/><i className="edu-tip"/></div><ol className="edu-list">{education.map(e=><li className="edu-entry" key={e.title}><i className="edu-node" aria-hidden="true"/><div className="edu-year">{e.year.replace(' →','')}{e.year.includes('→')&&<span className="edu-arrow"> →</span>}</div><div className="edu-body"><div className="edu-logo" aria-hidden="true">{e.logo?<><img src={e.logo} alt="" onError={event=>{event.currentTarget.style.display="none";event.currentTarget.parentElement?.classList.add("edu-logo-fallback");}}/><span className="edu-logo-initials">{e.initials}</span></>:e.initials}</div><h3 className="edu-title">{e.title}<span>{e.place}</span></h3><p className="edu-programme">{e.programme}</p><ul>{e.pointers.map(p=><li className="edu-pointer" key={p}><span className="edu-star" aria-hidden="true">✦</span><span>{p}</span></li>)}</ul></div></li>)}</ol></div></div></section>;
 }
