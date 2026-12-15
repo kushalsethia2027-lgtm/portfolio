@@ -34,6 +34,14 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Kept education programme labels at a consistent distance from the location while retaining their fade reveal. File: `src/Education.tsx`. Production build passed; approved for publication, Vercel status pending.
+
+### 2026-12-15
+
+- Replaced the Masters’ Union and Osmania education logos with the corresponding transparent assets from the user-provided saiharsha.in reference; displayed the white artwork in black on light cards. Files: `src/education.ts`, `src/education.css`, `public/assets/education/masters-reference.webp`, `public/assets/education/osmania-reference.webp`. Production build passed; browser verification pending. Approved for publication, Vercel status pending.
+
+### 2026-12-15
+
 - Consistent education logo-to-title spacing, visible achievement bullets and removed white logo containers using transparent styling and blending. Files: `src/Education.tsx`, `src/education.css`. Production build passed; browser verification pending. Approved for publication; Vercel deployment status pending.
 
 ### 2026-12-15

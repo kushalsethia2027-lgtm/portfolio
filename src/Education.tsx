@@ -37,7 +37,7 @@ export function Education({paused}:{paused:boolean}){
      const tl=gsap.timeline({paused:true});
      tl.fromTo(el.querySelector('.edu-logo'),{opacity:.35},{opacity:1,duration:.6,ease:'power3.out'},0)
       .fromTo(el.querySelector('.edu-title'),{opacity:.6},{opacity:1,duration:.6,ease:'power3.out'},0)
-      .fromTo(el.querySelector('.edu-programme'),{y:24},{y:0,duration:.6,ease:'power3.out'},.08)
+      .fromTo(el.querySelector('.edu-programme'),{opacity:.6},{opacity:1,duration:.6,ease:'power3.out'},.08)
       .fromTo(el.querySelectorAll('.edu-pointer'),{y:16},{y:0,duration:.6,stagger:.1,ease:'power3.out'},.16)
       .to(el.querySelector('.edu-node'),{scale:1.35,duration:.2},0).to(el.querySelector('.edu-node'),{scale:1,duration:.2},.2);
      return tl;
