@@ -43,3 +43,7 @@
 
 /* Keep the transition to the camera roll tight. */
 .education-section{padding-bottom:0}.edu-timeline{padding-bottom:12px}.edu-list{padding-bottom:8px}
+
+/* Consistent logo spacing and visible achievement markers. */
+.edu-logo,.edu-logo:has(img){background:transparent;border:0;border-radius:0;overflow:visible;margin-bottom:10px}.edu-logo img{mix-blend-mode:multiply}.edu-star{background:none;background-clip:border-box;-webkit-background-clip:border-box;color:#194cff;opacity:1;transform:none}
+@media(max-width:600px){.edu-logo{margin-bottom:10px}}

@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Consistent education logo-to-title spacing, visible achievement bullets and removed white logo containers using transparent styling and blending. Files: `src/Education.tsx`, `src/education.css`. Production build passed; browser verification pending. Approved for publication; Vercel deployment status pending.
+
+### 2026-12-15
+
 - Widened and left-aligned the closing biography for a shorter desktop layout, preserving readable text and natural wrapping on mobile. File: `src/closingSections.css`. Production build passed; browser measurements confirm three desktop lines and left alignment, with natural mobile wrapping. Approved for publication; Vercel deployment status pending.
 
 ### 2026-12-15
