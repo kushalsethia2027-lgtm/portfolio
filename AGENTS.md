@@ -34,6 +34,14 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Widened and left-aligned the closing biography for a shorter desktop layout, preserving readable text and natural wrapping on mobile. File: `src/closingSections.css`. Production build passed; browser measurements confirm three desktop lines and left alignment, with natural mobile wrapping. Approved for publication; Vercel deployment status pending.
+
+### 2026-12-15
+
+- Reduced the education-to-camera-roll gap and removed unnecessary timeline pinning when all cards fit; retained scroll distance where horizontal travel is needed. Files: `src/Education.tsx`, `src/education.css`. Production build passed; browser verification pending. Approved for publication; Vercel deployment status pending.
+
+### 2026-12-15
+
 - Aligned education card logos by removing their initial vertical reveal offset while retaining the fade animation, and reordered the cards chronologically from 2017 to 2026. File: `src/Education.tsx`. Production build passed; browser measurements confirm matching logo top offsets across all four cards at desktop and mobile widths. Approved for publication; deployment status pending.
 
 ### 2026-12-15

@@ -8,3 +8,6 @@
 @media(min-width:701px){.camera-roll:not(.roll-still) .roll-canvas{width:max(200vw,1900px);height:1110px}.camera-roll:not(.roll-still) .polaroid-position{left:calc(var(--col)*19% + 40px);top:calc(var(--row)*355px + 25px)}}
 
 .contact-key:before{display:none}
+/* Keep the full closing biography left-aligned and comfortably wide. */
+.closing-bio{max-width:1400px;width:100%;margin:0 0 30px;text-align:left;font-size:16px;line-height:1.5}
+@media(max-width:700px){.closing-bio{font-size:15px;line-height:1.5}}

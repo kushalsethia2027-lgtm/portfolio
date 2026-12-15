@@ -40,3 +40,6 @@
 .edu-body ul{display:flex;flex-direction:column;gap:5px}.edu-pointer{font-size:13px;line-height:1.35;padding:6px 8px;gap:7px;border-radius:9px}
 .edu-node{top:-43px}.edu-route{height:86px}
 @media(max-width:600px){.edu-list{gap:18px;padding-top:86px}.edu-entry{flex-basis:min(280px,78vw);width:min(280px,78vw)}.edu-body{display:block;padding:14px}.edu-logo{width:38px;height:38px;margin-bottom:10px}.edu-title{font-size:19px}.edu-title>span{font-size:14px}.edu-programme{font-size:14px;margin:8px 0}.edu-pointer{font-size:13px;padding:6px 8px}.edu-node{top:-43px}.edu-route{height:86px}}
+
+/* Keep the transition to the camera roll tight. */
+.education-section{padding-bottom:0}.edu-timeline{padding-bottom:12px}.edu-list{padding-bottom:8px}
