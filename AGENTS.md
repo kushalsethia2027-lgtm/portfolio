@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Aligned education card logos by removing their initial vertical reveal offset while retaining the fade animation, and reordered the cards chronologically from 2017 to 2026. File: `src/Education.tsx`. Production build passed; browser measurements confirm matching logo top offsets across all four cards at desktop and mobile widths. Approved for publication; deployment status pending.
+
+### 2026-12-15
+
 - Reduced education card width, typography and internal spacing while keeping text readable; preserved horizontal scrolling. File: `src/education.css`. Production build passed. Desktop and mobile screenshots checked; horizontal scrolling can show partial cards between stops. Approved for publication; deployment status pending.
 
 ### 2026-12-15
