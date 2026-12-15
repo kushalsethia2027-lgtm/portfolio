@@ -15,3 +15,16 @@
 /* Match the boardroom display heading. */
 .matrix-section .projects-heading h2{font-size:clamp(52px,6.6vw,100px);line-height:.9}
 @media(max-width:800px){.matrix-section .projects-heading h2{font-size:clamp(45px,10.5vw,83px)}}
+/* Project artwork sits beside the copy, never beneath readable text. */
+.work-matrix{max-width:1600px;background:#0b0b0b}
+.matrix-project{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px;align-items:center}
+.matrix-copy{width:100%;color:#e6edf2}
+.matrix-copy dd{font-weight:400}
+.matrix-art{position:relative;inset:auto;z-index:0;opacity:1;min-width:0;overflow:hidden;align-self:stretch;display:flex;align-items:center;pointer-events:none;mask-image:linear-gradient(to right,transparent,#000 12%)}
+.matrix-art img{display:block;width:100%;height:auto;object-fit:contain}
+.matrix-copy dl>div{display:block}
+.matrix-copy dt{margin-bottom:3px;color:#d7e2ea}
+.matrix-copy h3{line-height:1.08}
+@media(min-width:1051px){.matrix-project{min-height:270px}.matrix-copy dd{font-size:14px}.matrix-copy .matrix-result{font-size:15px}}
+@media(min-width:701px) and (max-width:1050px){.work-matrix{grid-template-columns:95px 1fr 1fr}.matrix-project{grid-template-columns:1fr}.matrix-art{height:150px;grid-row:1;mask-image:none}.matrix-art img{height:100%;object-fit:contain}}
+@media(max-width:700px){.matrix-project{grid-template-columns:1fr;gap:16px}.matrix-copy{width:100%}.matrix-art{grid-row:1;height:auto;max-height:230px;mask-image:none}.matrix-art img{max-height:230px;object-fit:contain}.matrix-copy dl>div{display:grid;grid-template-columns:65px minmax(0,1fr)}.matrix-copy dd{font-size:15px}.matrix-copy .matrix-result{font-size:17px}}

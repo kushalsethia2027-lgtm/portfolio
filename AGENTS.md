@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-16
 
+- Updated the Jet Airways pitch link to the user-provided revised deck, hosted locally at `public/files/jet-airways-revised-deck.pdf`. File: `src/projects.ts`. PDF text extraction verified. Added the four approved colourful WebP project visuals with separate readable copy/art columns on desktop and stacked mobile layouts (`src/Projects.tsx`, `src/projectMatrix.css`, `src/projects.ts`, `public/assets/projects/`). Production build passed; screenshots checked at 1440×900 and 390×844, all images loaded and no horizontal overflow. User approved publication; pushing to GitHub for Vercel.
+
+### 2026-12-16
+
 - Removed Camera Roll heading punctuation, matched its grey gradient to Work in Motion, and matched Education heading sizing to the matrix with natural wrapping. Files: `src/CameraRoll.tsx`, `src/closingSections.css`, `src/education.css`. Production build passed; approved for publication, Vercel status pending.
 
 ### 2026-12-16
