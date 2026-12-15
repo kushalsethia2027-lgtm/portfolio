@@ -55,3 +55,7 @@
 
 /* Fit the education heading on one line across screen sizes. */
 .education-section h2{font-size:clamp(22px,5.1vw,100px);white-space:nowrap}
+
+/* Match the Work in Motion heading size; wrap naturally on narrow screens. */
+.education-section h2{font-size:clamp(52px,6.6vw,100px);white-space:normal}
+@media(max-width:800px){.education-section h2{font-size:clamp(45px,10.5vw,83px)}}

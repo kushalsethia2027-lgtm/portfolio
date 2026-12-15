@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-16
 
+- Removed Camera Roll heading punctuation, matched its grey gradient to Work in Motion, and matched Education heading sizing to the matrix with natural wrapping. Files: `src/CameraRoll.tsx`, `src/closingSections.css`, `src/education.css`. Production build passed; approved for publication, Vercel status pending.
+
+### 2026-12-16
+
 - Matched the Camera Roll heading colour and full stop to the Work in Motion heading grey. File: `src/closingSections.css`. Production build passed; approved for publication, Vercel status pending.
 
 ### 2026-12-16
