@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-16
 
+- Removed the desktop matrix artwork’s left-edge gradient mask so transparent illustrations display clearly without dark fading. File: `src/projectMatrix.css`. Production build and browser checks at 1440, 1051, 1024, 390 and 320px passed with all images loaded, no copy clipping, horizontal overflow or runtime errors. Desktop screenshot inspected. Publishing through GitHub main; deployment checked separately.
+
+### 2026-12-16
+
 - Removed the baked-in backgrounds from all four matrix illustrations with transparent WebP assets; enlarged and right-aligned artwork to the desktop cell edges, allowing copy to wrap in a protected left column. Mobile retains stacked readable content and right-aligned transparent artwork. Files: `src/projectMatrix.css`, `src/Projects.tsx`, `public/assets/projects/{duolingo,jet,nimantran,cardiq}.webp`. Production build passed. Browser checks at 1440, 1051, 1024, 390 and 320px confirm all images load, no copy clipping, horizontal overflow or runtime errors; desktop/mobile screenshots inspected. Publishing through GitHub main; Vercel status checked separately.
 
 ### 2026-12-16
