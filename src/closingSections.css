@@ -19,3 +19,5 @@
 
 /* Match the centred Work in Motion display heading. */
 .camera-roll header{text-align:center}.camera-roll h2{font-family:inherit;font-weight:900;letter-spacing:-.055em;line-height:.9}
+/* Match the Work in Motion heading colour. */
+.camera-roll h2{color:#d7e2ea}.camera-roll h2 .closing-dot{background:none;color:inherit}

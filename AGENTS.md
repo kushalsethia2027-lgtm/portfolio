@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-16
 
+- Matched the Camera Roll heading colour and full stop to the Work in Motion heading grey. File: `src/closingSections.css`. Production build passed; approved for publication, Vercel status pending.
+
+### 2026-12-16
+
 - Centred the Camera Roll heading to match the Work in Motion typography, and kept the Education heading on one line. Files: `src/CameraRoll.tsx`, `src/Education.tsx`, `src/closingSections.css`, `src/education.css`. Production build passed; browser checks at 320px, 390px and 1440px confirm matching Camera Roll and matrix heading sizes and centered alignment, with Education on one line. Approved for publication; Vercel deployment status pending.
 
 ### 2026-12-15
