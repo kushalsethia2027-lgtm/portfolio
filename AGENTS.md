@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-16
 
+- Revised matrix artwork to fill and blend into the right side of each desktop quadrant with a dark overlay protecting full text. Preserved published matrix dimensions: 604.34px height at 1440px, mobile unchanged at 2367.75px. File: `src/projectMatrix.css`. Browser checks confirm image loading and no horizontal overflow at 1440px and 390px. Regenerated all four illustrations as square compositions with complete subjects and no embedded headings, using contain sizing to avoid cropping. Updated WebP assets and image dimensions in `src/Projects.tsx`. Desktop screenshot confirms the same 604.34px matrix height. User approved the actual browser preview. Production build passed; approved for publication through GitHub/Vercel.
+
+### 2026-12-16
+
 - Updated the Jet Airways pitch link to the user-provided revised deck, hosted locally at `public/files/jet-airways-revised-deck.pdf`. File: `src/projects.ts`. PDF text extraction verified. Added the four approved colourful WebP project visuals with separate readable copy/art columns on desktop and stacked mobile layouts (`src/Projects.tsx`, `src/projectMatrix.css`, `src/projects.ts`, `public/assets/projects/`). Production build passed; screenshots checked at 1440×900 and 390×844, all images loaded and no horizontal overflow. User approved publication; pushing to GitHub for Vercel.
 
 ### 2026-12-16
