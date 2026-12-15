@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-15
 
+- Compacted the desktop Work in Motion matrix, reducing its width, row height and spacing while keeping text and controls readable. File: `src/projectMatrix.css`. Production build passed; browser measurements show a 480px matrix height at 1440×900 and 1280×720. Approved for publication; Vercel status pending.
+
+### 2026-12-15
+
 - Kept education all education card content at full opacity throughout the scroll so all cards retain consistent colour. File: `src/Education.tsx`. Production build passed; approved for publication, Vercel status pending.
 
 ### 2026-12-15
