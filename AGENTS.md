@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Removed residual right-side portfolio footer marks from all five boardroom slides by extending the white footer cover while retaining the experience attribution. File: `src/boardroom.css`. Production build passed; deployment to be checked.
+
+### 2026-12-17
+
 - Changed Duolingo Code’s View the Pitch to open the user-provided YouTube video in an accessible in-page dialog, with close, Escape, backdrop and external YouTube fallback. Files: `src/Projects.tsx`, `src/projectMatrix.css`. Production build and desktop/mobile interaction checks passed; deployment verification follows.
 
 ### 2026-12-17
