@@ -49,3 +49,14 @@
 .roll-gallery-card figcaption{height:auto;max-height:none;overflow:visible;white-space:normal;word-break:normal;overflow-wrap:anywhere;padding:10px 4px 12px}
 .roll-gallery-card figcaption.caption-long{font-size:16px;line-height:1.2}
 @media(max-width:600px){.roll-gallery-card figcaption{padding:8px 3px 10px}.roll-gallery-card figcaption.caption-long{font-size:13px;line-height:1.2}}
+
+/* Keep the gallery in a fixed viewport while page scroll moves the polaroids. */
+.camera-roll.roll-gallery:not(.gallery-static){height:100svh;min-height:0;overflow:hidden;display:flex;flex-direction:column;padding:25px 24px 20px}
+.roll-gallery-viewport{flex:1;min-height:0;overflow:hidden;position:relative}
+.roll-gallery-grid{margin:18px auto 35px;will-change:transform}
+@media(max-width:600px){.camera-roll.roll-gallery:not(.gallery-static){padding:20px 14px 15px}.roll-gallery-viewport{flex:1}.roll-gallery-grid{margin-top:18px}}
+.camera-roll.gallery-static{height:auto;overflow:visible}.gallery-static .roll-gallery-viewport{overflow:visible}
+@media(prefers-reduced-motion:reduce){.camera-roll.roll-gallery{height:auto;overflow:visible}.roll-gallery-viewport{overflow:visible}}
+
+.roll-gallery-card figcaption{display:block;text-align:center;align-content:center}
+.roll-gallery-card figcaption .caption-flag{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.2em;object-fit:contain}

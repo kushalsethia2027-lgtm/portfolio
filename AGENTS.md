@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Made Camera Roll a pinned viewing panel, moving the scattered polaroid grid with page scroll; reduced-motion and paused modes use a static accessible gallery. Included a bundled United States flag graphic in the American Dream caption for platforms without flag emoji support. Files: `src/CameraRoll.tsx`, `src/closingSections.css`, `public/assets/camera-roll/us-flag.svg`. Scroll tested at 1440px and 390px; production build passed. User approved publication, Vercel deployment pending.
+
+
+### 2026-12-17
+
 - Allowed Camera Roll captions to expand and adjusted longer caption text on desktop and mobile, including Pratham Mittal. Files: `src/CameraRoll.tsx`, `src/closingSections.css`. User requested publication; build and deployment status to be checked.
 
 
