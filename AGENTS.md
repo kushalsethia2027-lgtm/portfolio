@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Replaced the boardroom projector content with the five user-approved static consulting slides, including the revised GTM slide. Kept chair controls and desktop expand control; added readable mobile text accompanying the slides. Files: `src/Value.tsx`, `src/boardroom.css`, `public/assets/boardroom/slides/*.webp`. Production build passed. Browser checks at 1440, 800, 390 and 320px confirmed all five slides load and switch with no horizontal overflow; desktop expanded view checked. Publishing to GitHub main; Vercel status to be checked.
+
+### 2026-12-17
+
 - Linked the user-provided think-cell certificate to Duolingo Code and NMIMS Brandstorm certificate to Jet Airways in the Work in Motion matrix. Files: `src/Projects.tsx`, `public/files/thinkcell-certificate.pdf`, `public/files/nmims-certificate.webp`. Production build and local link checks passed; Vercel deployment to be verified.
 
 ### 2026-12-17

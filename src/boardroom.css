@@ -29,3 +29,14 @@
 @media(max-width:800px){.boardroom-section{padding-bottom:40px}}
 /* Keep the contact prompt inside the boardroom image at desktop sizes. */
 @media(min-width:801px){.boardroom-your-seat{top:auto;bottom:3%}}
+
+/* Approved, static consulting slides displayed in the projector. */
+.boardroom-screen,.boardroom-expanded .boardroom-screen{display:block;padding:0;height:auto;aspect-ratio:1672/941;background:#fff;overflow:hidden}
+.boardroom-approved-slide{display:block;width:100%;height:100%;object-fit:contain}
+.boardroom-slide-expand{position:absolute;right:3px;top:3px;z-index:2;border:0;border-radius:4px;padding:5px;background:#10151dcc;color:#fff;display:grid;place-items:center}
+@media(max-width:800px){.boardroom-screen,.boardroom-expanded .boardroom-screen{padding:0;min-height:0;height:auto;aspect-ratio:1672/941;border:0;border-radius:6px}.boardroom-slide-expand{display:none}}
+
+.boardroom-slide-mobile-copy{display:none}
+@media(max-width:800px){.boardroom-screen,.boardroom-expanded .boardroom-screen{aspect-ratio:auto}.boardroom-approved-slide{height:auto;aspect-ratio:1672/941}.boardroom-slide-mobile-copy{display:block;padding:18px;background:#fff;color:#10151d}.boardroom-slide-mobile-copy h3{font-size:21px;line-height:1.15;margin:0 0 10px}.boardroom-slide-mobile-copy p{font-size:14px;line-height:1.45;margin:0 0 10px}.boardroom-slide-mobile-copy strong{color:#194cff;font-size:20px}.boardroom-slide-mobile-copy small{font-size:12px;color:#4b5563}}
+
+.boardroom-slide-image{position:relative;width:100%;aspect-ratio:1672/941;background:#fff}.boardroom-slide-footer-cover{position:absolute;right:0;bottom:0;width:31%;height:5.7%;background:#fff;pointer-events:none}
