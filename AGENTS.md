@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Changed Duolingo Code’s View the Pitch to open the user-provided YouTube video in an accessible in-page dialog, with close, Escape, backdrop and external YouTube fallback. Files: `src/Projects.tsx`, `src/projectMatrix.css`. Production build and desktop/mobile interaction checks passed; deployment verification follows.
+
+### 2026-12-17
+
 - Replaced the boardroom projector content with the five user-approved static consulting slides, including the revised GTM slide. Kept chair controls and desktop expand control; added readable mobile text accompanying the slides. Files: `src/Value.tsx`, `src/boardroom.css`, `public/assets/boardroom/slides/*.webp`. Production build passed. Browser checks at 1440, 800, 390 and 320px confirmed all five slides load and switch with no horizontal overflow; desktop expanded view checked. Publishing to GitHub main; Vercel status to be checked.
 
 ### 2026-12-17
