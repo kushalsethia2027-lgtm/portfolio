@@ -58,3 +58,5 @@
  .matrix-copy dl>div{margin:5px 0}
  .matrix-links{margin-top:9px}
 }
+/* Align column headings with the matrix axis typography. */
+@media(min-width:701px){.matrix-column{font-size:17px;text-align:center}}

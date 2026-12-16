@@ -24,3 +24,15 @@
 
 /* Use the same grey gradient as Work in Motion. */
 .camera-roll h2{background:linear-gradient(#646973,#bbccd7);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+/* A single horizontal route keeps every memory visible during the scroll. */
+.camera-roll:not(.roll-still) .roll-canvas{width:calc(15 * 310px + 80px);height:100%;min-height:350px}
+.camera-roll:not(.roll-still) .polaroid-position{left:calc(var(--col) * 310px + 40px);top:50%;width:270px;transform:translateY(-50%)}
+.polaroid-photo video{display:block;width:100%;height:100%;object-fit:cover}
+.polaroid figcaption{padding:10px 2px;line-height:1.15;overflow-wrap:anywhere}
+@media(max-width:600px){.camera-roll:not(.roll-still) .roll-canvas{width:calc(15 * 245px + 40px);min-height:300px}.camera-roll:not(.roll-still) .polaroid-position{left:calc(var(--col) * 245px + 20px);width:215px}}
+
+/* Stagger the memories while keeping each card in the scrollable view. */
+.camera-roll:not(.roll-still) .polaroid-position:nth-child(3n+1){top:38%;margin-top:0}
+.camera-roll:not(.roll-still) .polaroid-position:nth-child(3n+2){top:62%;margin-top:0}
+.camera-roll:not(.roll-still) .polaroid-position:nth-child(3n){top:48%;margin-top:0}
+@media(max-width:600px){.camera-roll:not(.roll-still) .polaroid-position:nth-child(odd){top:42%}.camera-roll:not(.roll-still) .polaroid-position:nth-child(even){top:58%}}
