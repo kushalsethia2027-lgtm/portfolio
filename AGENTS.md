@@ -284,3 +284,5 @@ The following entries summarize verified Git commits, not a complete account of 
 - Earlier photo framing commits `501aa8a`, `285150a`, and `fd78219` were superseded by the later photo replacement above.
 - This guide was added to share verified context and establish the ongoing change-log process.
 
+
+- Updated the browser tab title to “Kushal Sethia - Portfolio” in `index.html`.
