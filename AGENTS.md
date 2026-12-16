@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Put “at NMIMS Brandstorm” on a new line in the Jet Airways result while retaining the shared result styling. File: `src/Projects.tsx`. User requested publication; build and Vercel deployment to be checked.
+
+
+### 2026-12-17
+
 - Reduced and matched desktop matrix result typography, widened the copy area and tightened vertical spacing. File: `src/projectMatrix.css`. Build passed; browser checks at 1440px and 1920px confirmed Jet Airways result takes two lines and CardIQ one, all four at 12px; mobile wraps naturally at 17px. User approved publication.
 
 ### 2026-12-17
