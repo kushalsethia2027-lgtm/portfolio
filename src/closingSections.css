@@ -44,3 +44,8 @@
 @media(max-width:600px){.camera-roll.roll-gallery{padding-inline:14px}.roll-gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 9px;margin-top:35px}.roll-gallery-card{padding:5px 5px 0}.roll-gallery-card figcaption{font-size:clamp(10px,2.8vw,15px);min-height:54px;padding:5px 0;line-height:1.1}.roll-gallery-card:before{height:12px;top:-5px}.roll-gallery-card:nth-child(3n+2){margin-top:12px}}
 /* Larger captions and touch-friendly cards on phones. */
 @media(max-width:600px){.roll-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px;padding:0 5px}.roll-gallery-card{padding:7px 7px 0}.roll-gallery-card figcaption{font-size:clamp(13px,3.6vw,16px);min-height:60px;line-height:1.2}.roll-gallery-card:nth-child(3n+2){margin-top:0}.roll-gallery-card:nth-child(even){margin-top:15px}}
+
+/* Let captions expand naturally and keep long ones legible on every card. */
+.roll-gallery-card figcaption{height:auto;max-height:none;overflow:visible;white-space:normal;word-break:normal;overflow-wrap:anywhere;padding:10px 4px 12px}
+.roll-gallery-card figcaption.caption-long{font-size:16px;line-height:1.2}
+@media(max-width:600px){.roll-gallery-card figcaption{padding:8px 3px 10px}.roll-gallery-card figcaption.caption-long{font-size:13px;line-height:1.2}}

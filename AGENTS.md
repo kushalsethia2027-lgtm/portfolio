@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Allowed Camera Roll captions to expand and adjusted longer caption text on desktop and mobile, including Pratham Mittal. Files: `src/CameraRoll.tsx`, `src/closingSections.css`. User requested publication; build and deployment status to be checked.
+
+
+### 2026-12-17
+
 - Replaced the single-line Camera Roll with five scattered rows of three polaroids. Desktop uses three columns and phones use two for readable captions; the page scroll reveals each row. American Dream and NASA HQ start the gallery, A1 is in the middle, and beach and mountain remain adjacent. Files: `src/CameraRoll.tsx`, `src/closingSections.css`, `src/lifePhotos.ts`. Build passed; user approved publication; Vercel status pending.
 
 
