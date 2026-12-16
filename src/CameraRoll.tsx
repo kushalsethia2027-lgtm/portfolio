@@ -10,8 +10,8 @@ export function CameraRoll({paused}:{paused:boolean}){
  useLayoutEffect(()=>{
   if(paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches || !root.current)return;
   const section=root.current, panel=section.querySelector<HTMLElement>('.roll-gallery-viewport')!, grid=section.querySelector<HTMLElement>('.roll-gallery-grid')!;
-  const travel=()=>Math.max(0,grid.scrollHeight-panel.clientHeight);
-  const ctx=gsap.context(()=>{gsap.to(grid,{y:()=>-travel(),ease:'none',scrollTrigger:{trigger:section,start:'top top',end:()=>'+='+Math.max(window.innerHeight,travel()*1.5),pin:true,scrub:true,invalidateOnRefresh:true}});},section);
+  const travel=()=>Math.max(0,grid.scrollWidth-panel.clientWidth);
+  const ctx=gsap.context(()=>{gsap.fromTo(grid,{x:()=>-travel()},{x:0,ease:'none',scrollTrigger:{trigger:section,start:'top top',end:()=>'+='+Math.max(window.innerHeight*2,travel()*2),pin:true,scrub:true,invalidateOnRefresh:true}});},section);
   return()=>ctx.revert();
  },[paused]);
  useEffect(()=>{
