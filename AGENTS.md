@@ -34,7 +34,7 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
-- Arranged Camera Roll in five columns and three rows and changed scroll motion to move the polaroids right within the fixed panel. Reduced-motion and paused modes retain a static gallery. Files: `src/CameraRoll.tsx`, `src/closingSections.css`, `src/lifePhotos.ts`. Build passed; rightward motion checked at 1440px and 390px. User approved publication; Vercel deployment pending.
+- Reverted the five-column rightward Camera Roll, restoring the preceding vertical scrolling panel at the user’s request. Files: `src/CameraRoll.tsx`, `src/closingSections.css`, `src/lifePhotos.ts`. Publication requested; deployment pending.
 
 
 ### 2026-12-17

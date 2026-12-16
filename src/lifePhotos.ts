@@ -30,6 +30,16 @@ export const lifePhotos = [
     "width": 270
   },
   {
+    "src": "/assets/camera-roll/04.webp",
+    "alt": "CommerceX Council 🤝",
+    "caption": "CommerceX Council 🤝",
+    "video": false,
+    "rotation": 4,
+    "x": 3,
+    "y": 0,
+    "width": 270
+  },
+  {
     "src": "/assets/camera-roll/05.webp",
     "alt": "Definitely a beach person 🏖️",
     "caption": "Definitely a beach person 🏖️",
@@ -46,16 +56,6 @@ export const lifePhotos = [
     "video": false,
     "rotation": -4,
     "x": 5,
-    "y": 0,
-    "width": 270
-  },
-  {
-    "src": "/assets/camera-roll/04.webp",
-    "alt": "CommerceX Council 🤝",
-    "caption": "CommerceX Council 🤝",
-    "video": false,
-    "rotation": 4,
-    "x": 3,
     "y": 0,
     "width": 270
   },
