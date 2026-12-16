@@ -32,7 +32,6 @@ export function Education({paused}:{paused:boolean}){
    const motion=gsap.matchMedia();
    motion.add('(prefers-reduced-motion: no-preference)',()=>{
     const distance=()=>Math.max(0,list.scrollWidth-viewport.clientWidth);
-    if(distance()<1){entries.forEach(el=>el.classList.add('is-active'));gsap.set(route,{strokeDasharray:'none',strokeDashoffset:0});return;}
     const reveals=entries.map(el=>{
      const tl=gsap.timeline({paused:true});
      tl.to(el.querySelector('.edu-node'),{scale:1.35,duration:.2},0).to(el.querySelector('.edu-node'),{scale:1,duration:.2},.2);
@@ -42,11 +41,13 @@ export function Education({paused}:{paused:boolean}){
     gsap.to(state,{progress:1,ease:'none',onUpdate:()=>{
       const travel=distance()*state.progress;
       gsap.set(list,{x:-travel});
-      const lead=Math.min(list.scrollWidth,travel+viewport.clientWidth*.4);
       const length=route.getTotalLength();
       route.style.strokeDasharray=String(length);
       route.style.strokeDashoffset=String(length*(1-state.progress));
-      entries.forEach((el,i)=>{const active=lead>=el.offsetLeft+8;if(el.classList.contains('is-active')!==active){el.classList.toggle('is-active',active);active?reveals[i].play():reveals[i].reverse();}});
+      const tip=route.getPointAtLength(length*state.progress).x;
+      const routeWidth=route.ownerSVGElement!.viewBox.baseVal.width;
+      const svgWidth=route.ownerSVGElement!.getBoundingClientRect().width;
+      entries.forEach((el,i)=>{const node=el.querySelector<HTMLElement>('.edu-node')!;const nodeX=(el.offsetLeft+node.offsetLeft+node.offsetWidth/2)/svgWidth*routeWidth;const active=state.progress>0&&tip>=nodeX;if(el.classList.contains('is-active')!==active){el.classList.toggle('is-active',active);active?reveals[i].play():reveals[i].reverse();}});
      },scrollTrigger:{trigger:viewport,start:'top 15%',end:()=>'+='+Math.max(400,distance()*1.5),pin:true,scrub:.6,invalidateOnRefresh:true}});
     return()=>reveals.forEach(t=>t.kill());
    });
