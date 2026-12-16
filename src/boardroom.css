@@ -27,3 +27,5 @@
 /* Desktop chair controls remain available on the boardroom itself. */
 @media(min-width:801px){.boardroom-selector{display:none}.boardroom-stage{margin-bottom:0}.boardroom-section{padding-bottom:24px}}
 @media(max-width:800px){.boardroom-section{padding-bottom:40px}}
+/* Keep the contact prompt inside the boardroom image at desktop sizes. */
+@media(min-width:801px){.boardroom-your-seat{top:auto;bottom:3%}}

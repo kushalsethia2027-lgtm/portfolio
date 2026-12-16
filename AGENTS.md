@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Anchored the desktop boardroom “Your seat” contact box above the bottom edge of the image so it remains fully visible. File: `src/boardroom.css`. Production build passed; user approved publication, Vercel status pending.
+
+
+### 2026-12-17
+
 - Put “at NMIMS Brandstorm” on a new line in the Jet Airways result while retaining the shared result styling. File: `src/Projects.tsx`. User requested publication; build and Vercel deployment to be checked.
 
 
