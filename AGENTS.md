@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Replaced the single-line Camera Roll with five scattered rows of three polaroids. Desktop uses three columns and phones use two for readable captions; the page scroll reveals each row. American Dream and NASA HQ start the gallery, A1 is in the middle, and beach and mountain remain adjacent. Files: `src/CameraRoll.tsx`, `src/closingSections.css`, `src/lifePhotos.ts`. Build passed; user approved publication; Vercel status pending.
+
+
+### 2026-12-17
+
 - Added 13 photos and two muted looping videos to Camera Roll using supplied filenames as captions, with one emoji per caption and requested adjacent pairs. Staggered the cards while arranging their scroll path to reveal every card. Files: `src/CameraRoll.tsx`, `src/lifePhotos.ts`, `src/closingSections.css`, `public/assets/camera-roll/`. Browser geometry checked at 1440px and 390px; build passed; user approved publication, Vercel status pending.
 
 

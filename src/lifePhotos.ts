@@ -1,11 +1,21 @@
 export const lifePhotos = [
   {
-    "src": "/assets/camera-roll/01.webp",
-    "alt": "A1 from Day 1 👬🏻",
-    "caption": "A1 from Day 1 👬🏻",
+    "src": "/assets/camera-roll/10.webp",
+    "alt": "Livin' the American Dream 🇺🇸",
+    "caption": "Livin' the American Dream 🇺🇸",
+    "video": false,
+    "rotation": -2,
+    "x": 9,
+    "y": 0,
+    "width": 270
+  },
+  {
+    "src": "/assets/camera-roll/11.webp",
+    "alt": "My work family @  NASA HQ 🚀",
+    "caption": "My work family @  NASA HQ 🚀",
     "video": false,
     "rotation": -4,
-    "x": 0,
+    "x": 10,
     "y": 0,
     "width": 270
   },
@@ -16,16 +26,6 @@ export const lifePhotos = [
     "video": false,
     "rotation": 3,
     "x": 1,
-    "y": 0,
-    "width": 270
-  },
-  {
-    "src": "/assets/camera-roll/03.webp",
-    "alt": "Anchored first National Case Comp organised by CommerceX club 🎤",
-    "caption": "Anchored first National Case Comp organised by CommerceX club 🎤",
-    "video": false,
-    "rotation": -3,
-    "x": 2,
     "y": 0,
     "width": 270
   },
@@ -70,6 +70,16 @@ export const lifePhotos = [
     "width": 270
   },
   {
+    "src": "/assets/camera-roll/01.webp",
+    "alt": "A1 from Day 1 👬🏻",
+    "caption": "A1 from Day 1 👬🏻",
+    "video": false,
+    "rotation": -4,
+    "x": 0,
+    "y": 0,
+    "width": 270
+  },
+  {
     "src": "/assets/camera-roll/08.mp4",
     "alt": "I can dance too 🕺🏻",
     "caption": "I can dance too 🕺🏻",
@@ -80,32 +90,22 @@ export const lifePhotos = [
     "width": 270
   },
   {
+    "src": "/assets/camera-roll/03.webp",
+    "alt": "Anchored first National Case Comp organised by CommerceX club 🎤",
+    "caption": "Anchored first National Case Comp organised by CommerceX club 🎤",
+    "video": false,
+    "rotation": -3,
+    "x": 2,
+    "y": 0,
+    "width": 270
+  },
+  {
     "src": "/assets/camera-roll/09.webp",
     "alt": "Lewis Hamilton is 8-time WDC. Period. 🏆",
     "caption": "Lewis Hamilton is 8-time WDC. Period. 🏆",
     "video": false,
     "rotation": 4,
     "x": 8,
-    "y": 0,
-    "width": 270
-  },
-  {
-    "src": "/assets/camera-roll/10.webp",
-    "alt": "Livin' the American Dream 🇺🇸",
-    "caption": "Livin' the American Dream 🇺🇸",
-    "video": false,
-    "rotation": -2,
-    "x": 9,
-    "y": 0,
-    "width": 270
-  },
-  {
-    "src": "/assets/camera-roll/11.webp",
-    "alt": "My work family @  NASA HQ 🚀",
-    "caption": "My work family @  NASA HQ 🚀",
-    "video": false,
-    "rotation": -4,
-    "x": 10,
     "y": 0,
     "width": 270
   },
