@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Linked the user-provided think-cell certificate to Duolingo Code and NMIMS Brandstorm certificate to Jet Airways in the Work in Motion matrix. Files: `src/Projects.tsx`, `public/files/thinkcell-certificate.pdf`, `public/files/nmims-certificate.webp`. Production build and local link checks passed; Vercel deployment to be verified.
+
+### 2026-12-17
+
 - Reverted the five-column rightward Camera Roll, restoring the preceding vertical scrolling panel at the user’s request. Files: `src/CameraRoll.tsx`, `src/closingSections.css`, `src/lifePhotos.ts`. Publication requested; deployment pending.
 
 
