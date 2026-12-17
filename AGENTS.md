@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Increased the interactive portrait silhouette inset to address remaining edge contamination. File: `src/LivingPortrait.tsx`. Build passed; local desktop preview checked; static fallback unchanged. Publication requested.
+
+
+### 2026-12-17
+
 - Applied a subtle alpha-edge cleanup in the interactive portrait shader to reduce isolated edge speckles without changing the approved portrait image. File: `src/LivingPortrait.tsx`. Build passed; animated canvas screenshots checked at mobile and desktop widths; publication requested.
 
 
