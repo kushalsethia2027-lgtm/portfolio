@@ -34,6 +34,12 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Centered all four mobile matrix visuals and reserved a consistent mobile boardroom copy height across all five selections to prevent layout-triggered scroll refresh/jumps. Files: `src/Value.tsx`, `src/boardroom.css`, `src/projectMatrix.css`.
+
+- Removed coloured cutout fringe with a shared inset, feathered alpha filter on the static and animated portraits. Original facial pixels and interactions retained. Files: `src/LivingPortrait.tsx`, `src/style.css`. Build and responsive checks performed before publication.
+
+### 2026-12-17
+
 - Integrated the approved living portrait with left/right gaze, blinking and spring cheek drag, without preview buttons. Preserved the motion toggle and static fallback. Files: `src/LivingPortrait.tsx`, `src/main.tsx`, `src/style.css`, `public/assets/portrait/`. Production build passed; publication authorized, deployment verification follows.
 
 ### 2026-12-17

@@ -40,3 +40,6 @@
 @media(max-width:800px){.boardroom-screen,.boardroom-expanded .boardroom-screen{aspect-ratio:auto}.boardroom-approved-slide{height:auto;aspect-ratio:1672/941}.boardroom-slide-mobile-copy{display:block;padding:18px;background:#fff;color:#10151d}.boardroom-slide-mobile-copy h3{font-size:21px;line-height:1.15;margin:0 0 10px}.boardroom-slide-mobile-copy p{font-size:14px;line-height:1.45;margin:0 0 10px}.boardroom-slide-mobile-copy strong{color:#194cff;font-size:20px}.boardroom-slide-mobile-copy small{font-size:12px;color:#4b5563}}
 
 .boardroom-slide-image{position:relative;width:100%;aspect-ratio:1672/941;background:#fff}.boardroom-slide-footer-cover{position:absolute;right:0;bottom:0;width:42%;height:7.8%;background:#fff;pointer-events:none}
+
+.boardroom-mobile-copy-stack{display:none}
+@media(max-width:800px){.boardroom-mobile-copy-stack{display:grid}.boardroom-mobile-copy-stack .boardroom-slide-mobile-copy{grid-area:1/1}.boardroom-section{overflow-anchor:none}}
