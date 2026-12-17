@@ -101,4 +101,4 @@ html{scroll-behavior:smooth}.about-section{min-height:100svh;padding:140px 24px 
 }
 
 /* Remove contaminated outline from both portrait rendering paths. */
-.living-portrait > .portrait{filter:url(#portrait-edge-cleanup)}
+.living-portrait > img.portrait{filter:url(#portrait-edge-cleanup)}

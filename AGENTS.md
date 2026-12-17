@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Removed the dynamic SVG filter from the animated portrait canvas, keeping shader edge cleanup, and delayed hiding the static fallback until the first rendered frame. Files: `src/LivingPortrait.tsx`, `src/style.css`. Build passed and local mobile and desktop rendering checked; flicker on physical devices remains unverified. Publication requested.
+
+
+### 2026-12-17
+
 - Added shared portrait outline cleanup for animated and static rendering paths. Files: `src/LivingPortrait.tsx`, `src/style.css`. Production build passed; animated close-up and static mobile preview inspected; publication requested.
 
 
