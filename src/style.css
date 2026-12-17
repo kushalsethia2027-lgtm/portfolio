@@ -91,3 +91,11 @@ html{scroll-behavior:smooth}.about-section{min-height:100svh;padding:140px 24px 
 
 /* Remove contaminated cutout fringe without changing facial features. */
 
+
+/* Give the lower About decorations their own space on phones. */
+@media(max-width:767px){
+ .about-section>.contact-button{margin-top:88px;position:relative;z-index:1}
+ .jack-object,.jack-group{width:clamp(68px,19vw,105px);bottom:32px}
+ .jack-object{left:2%}
+ .jack-group{right:2%}
+}

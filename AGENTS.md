@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Adjusted the two lower About decorations on mobile, reserving space below the copy and balancing their size and positions around the contact button. File: `src/style.css`. Production build passed; publication requested.
+
+
+### 2026-12-17
+
 - Restored the original static hero portrait in `src/main.tsx` and `src/content.ts`; removed interactive facial animation from the rendered hero. Build passed; not yet published.
 
 
