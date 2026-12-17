@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Applied a subtle alpha-edge cleanup in the interactive portrait shader to reduce isolated edge speckles without changing the approved portrait image. File: `src/LivingPortrait.tsx`. Build passed; animated canvas screenshots checked at mobile and desktop widths; publication requested.
+
+
+### 2026-12-17
+
 - Removed the grey colour clamp from the interactive portrait shader; edge speckle cleanup remains unverified. File: `src/LivingPortrait.tsx`. Not published.
 
 
