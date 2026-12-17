@@ -4,7 +4,7 @@ export const content = {
  disciplines: ['Strategy', 'Growth', 'Business operations'],
  email: 'kushal.sethia2027@mastersunion.org',
  linkedin: 'https://www.linkedin.com/in/kushal-sethia/',
- portrait: '/assets/kushal-refined.png',
+ portrait: '/assets/portrait/refined-approved-v4.webp',
  portraitAlt: 'Stylised 3D floating head of Kushal Sethia, smiling',
  resume: '/assets/kushal-sethia-resume.pdf'
 };
