@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Rebalanced the lower About illustrations on mobile using their visible artwork bounds to better match the top pair. File: `src/style.css`. Production build passed; mobile layout visually checked at 390px; publication requested.
+
+
+### 2026-12-17
+
 - Adjusted the two lower About decorations on mobile, reserving space below the copy and balancing their size and positions around the contact button. File: `src/style.css`. Production build passed; publication requested.
 
 
