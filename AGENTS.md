@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Removed the grey colour clamp from the interactive portrait shader; edge speckle cleanup remains unverified. File: `src/LivingPortrait.tsx`. Not published.
+
+
+### 2026-12-17
+
 - Integrated the newly approved refined portrait with gaze, blink and gentler cheek drag, without preview controls. Removed opaque preview background for hero integration. Retained current About spacing and other account changes. Existing motion toggle and reduced-motion fallback remain. Files: `src/LivingPortrait.tsx`, `src/main.tsx`, `src/content.ts`, `public/assets/portrait/refined-approved-v4.webp`. Build and mobile/desktop checks run before publication.
 
 ### 2026-12-17
