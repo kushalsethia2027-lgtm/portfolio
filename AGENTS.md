@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-18
 
+- Removed extra bottom space in mobile boardroom cards by sizing the copy area to the selected card, and tightened the gap before the Work in Motion Matrix. Files: `src/Value.tsx`, `src/boardroom.css`, `src/projectMatrix.css`. Build and mobile geometry checked; not published.
+
+
+### 2026-12-18
+
 - Applied the existing portrait silhouette mask to the animated canvas as well as the static fallback, and cleared RGB on fully transparent pixels to prevent a rectangular compositing artifact. Files: `src/style.css`, `src/LivingPortrait.tsx`. Build passed; desktop and mobile local rendering checked, original reported artifact not reproduced locally; publication requested.
 
 

@@ -43,3 +43,5 @@
 
 .boardroom-mobile-copy-stack{display:none}
 @media(max-width:800px){.boardroom-mobile-copy-stack{display:grid}.boardroom-mobile-copy-stack .boardroom-slide-mobile-copy{grid-area:1/1}.boardroom-section{overflow-anchor:none}}
+
+@media(max-width:700px){.boardroom-section{padding-bottom:24px}}
