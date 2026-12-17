@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Reduced the mobile gap between About copy and the lower illustration row while keeping a visible separation, and tightened the transition to the boardroom. File: `src/style.css`. Production build passed and mobile screenshot checked at 390px; publication requested.
+
+
+### 2026-12-17
+
 - Rebalanced the lower About illustrations on mobile using their visible artwork bounds to better match the top pair. File: `src/style.css`. Production build passed; mobile layout visually checked at 390px; publication requested.
 
 
