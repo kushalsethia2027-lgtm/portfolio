@@ -99,3 +99,6 @@ html{scroll-behavior:smooth}.about-section{min-height:100svh;padding:140px 24px 
  .jack-object{width:90px;left:1%;bottom:16px}
  .jack-group{width:140px;right:1%;bottom:0}
 }
+
+/* Remove contaminated outline from both portrait rendering paths. */
+.living-portrait > .portrait{filter:url(#portrait-edge-cleanup)}

@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Added shared portrait outline cleanup for animated and static rendering paths. Files: `src/LivingPortrait.tsx`, `src/style.css`. Production build passed; animated close-up and static mobile preview inspected; publication requested.
+
+
+### 2026-12-17
+
 - Increased the interactive portrait silhouette inset to address remaining edge contamination. File: `src/LivingPortrait.tsx`. Build passed; local desktop preview checked; static fallback unchanged. Publication requested.
 
 
