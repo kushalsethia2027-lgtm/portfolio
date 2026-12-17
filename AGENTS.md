@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Restored the original static hero portrait in `src/main.tsx` and `src/content.ts`; removed interactive facial animation from the rendered hero. Build passed; not yet published.
+
+
+### 2026-12-17
+
 - Baked portrait edge cleanup into a new versioned WebP used by the static fallback and animated canvas. Removed runtime SVG filtering, avoiding mobile filter dependence and stale asset URLs. Original facial features and gaze assets retained. Build and desktop/mobile motion-toggle checks passed. Files: `src/content.ts`, `src/LivingPortrait.tsx`, `src/style.css`, `public/assets/portrait/neutral-clean-v2.webp`.
 
 ### 2026-12-17
