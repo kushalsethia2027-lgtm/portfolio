@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Baked portrait edge cleanup into a new versioned WebP used by the static fallback and animated canvas. Removed runtime SVG filtering, avoiding mobile filter dependence and stale asset URLs. Original facial features and gaze assets retained. Build and desktop/mobile motion-toggle checks passed. Files: `src/content.ts`, `src/LivingPortrait.tsx`, `src/style.css`, `public/assets/portrait/neutral-clean-v2.webp`.
+
+### 2026-12-17
+
 - Centered all four mobile matrix visuals and reserved a consistent mobile boardroom copy height across all five selections to prevent layout-triggered scroll refresh/jumps. Files: `src/Value.tsx`, `src/boardroom.css`, `src/projectMatrix.css`.
 
 - Removed coloured cutout fringe with a shared inset, feathered alpha filter on the static and animated portraits. Original facial pixels and interactions retained. Files: `src/LivingPortrait.tsx`, `src/style.css`. Build and responsive checks performed before publication.
