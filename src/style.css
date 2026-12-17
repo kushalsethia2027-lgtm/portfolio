@@ -87,7 +87,12 @@ html{scroll-behavior:smooth}.about-section{min-height:100svh;padding:140px 24px 
 
 .living-portrait{position:relative}.living-canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:auto;touch-action:pan-y;cursor:grab}.living-canvas:active{cursor:grabbing}
 
-.living-canvas{left:50%;right:auto;width:auto;max-width:100%;aspect-ratio:1263/1246;translate:-50% 0}
+/* Keep fallback, mask and WebGL UVs in the same undistorted rectangle. */
+.living-portrait{width:min(100%,75.79svh);margin-inline:auto;aspect-ratio:1269/1239}
+.living-portrait .portrait{width:100%;height:100%;max-height:none;object-fit:fill}
+.living-canvas{inset:0;aspect-ratio:1269/1239}
+@media(max-width:900px){.living-portrait{width:min(100%,63.5svh)}}
+@media(max-width:600px){.living-portrait{width:100%}}
 
 /* Remove contaminated cutout fringe without changing facial features. */
 
@@ -103,9 +108,5 @@ html{scroll-behavior:smooth}.about-section{min-height:100svh;padding:140px 24px 
 /* Remove contaminated outline from both portrait rendering paths. */
 
 
-/* Keep the dark portrait canvas clear of the hero title. */
-@media(min-width:901px){.heading-wrap{z-index:15;pointer-events:none}}
 
-.living-portrait > img.portrait{mix-blend-mode:lighten}
-
-.living-portrait{isolation:isolate}.living-portrait > img.portrait{mix-blend-mode:normal}.living-portrait:before{content:"";position:absolute;inset:0;background:#0c0c0c;z-index:1;pointer-events:none;mix-blend-mode:lighten}
+.living-portrait > img.portrait{mask:url(/assets/portrait/silhouette.svg) center/100% 100% no-repeat;-webkit-mask:url(/assets/portrait/silhouette.svg) center/100% 100% no-repeat}

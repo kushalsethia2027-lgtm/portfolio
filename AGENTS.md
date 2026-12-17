@@ -34,6 +34,8 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-18
 
+- Replaced opaque portrait compositing with a hand-traced SVG silhouette sampled by WebGL and shared with the static fallback. Removed the background rectangle and foreground-title override; aligned both render paths to the portrait aspect ratio. Preserved gaze, blink, gentle cheek drag and motion controls without preview buttons. Files: `src/LivingPortrait.tsx`, `src/style.css`, `public/assets/portrait/silhouette.svg`. Production build passed; desktop 1440px and mobile 390px high-density browser screenshots inspected for outline, left/right gaze, cheek pull and pause, with no horizontal page overflow. Physical iPhone verification remains outstanding. Submitted for Vercel publication; deployment checked separately.
+
 - Published the user-approved rebuilt portrait with cursor gaze, blink and gentle cheek drag, using an opaque background matched to the hero to avoid damaged transparent edges. Preserved the motion toggle, reduced-motion fallback and newer changes. Files: `src/LivingPortrait.tsx`, `src/main.tsx`, `src/content.ts`, `src/style.css`, `public/assets/portrait/rebuilt-opaque.webp`. Build passed and desktop/mobile browser layouts and pause state checked; physical iPhone verification remains outstanding.
 
 ### 2026-12-17
