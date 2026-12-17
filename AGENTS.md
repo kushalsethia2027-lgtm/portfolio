@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-18
 
+- Aligned the visible centres of the lower About illustrations with the top pair on mobile, accounting for transparent image margins. File: `src/style.css`. Production build passed and 390px preview inspected; publication requested.
+
+
+### 2026-12-18
+
 - Removed extra bottom space in mobile boardroom cards by sizing the copy area to the selected card, and tightened the gap before the Work in Motion Matrix. Files: `src/Value.tsx`, `src/boardroom.css`, `src/projectMatrix.css`. Build and mobile geometry checked; not published.
 
 
