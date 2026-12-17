@@ -34,6 +34,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-17
 
+- Integrated the approved living portrait with left/right gaze, blinking and spring cheek drag, without preview buttons. Preserved the motion toggle and static fallback. Files: `src/LivingPortrait.tsx`, `src/main.tsx`, `src/style.css`, `public/assets/portrait/`. Production build passed; publication authorized, deployment verification follows.
+
+### 2026-12-17
+
 - Removed residual right-side portfolio footer marks from all five boardroom slides by extending the white footer cover while retaining the experience attribution. File: `src/boardroom.css`. Production build passed; deployment to be checked.
 
 ### 2026-12-17

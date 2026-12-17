@@ -84,3 +84,7 @@ html{scroll-behavior:smooth}.about-section{min-height:100svh;padding:140px 24px 
 /* Bring the introduction and boardroom closer together. */
 .about-section{min-height:0;padding-bottom:48px}
 @media(max-width:767px){.about-section{padding-bottom:48px}}
+
+.living-portrait{position:relative}.living-canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:auto;touch-action:pan-y;cursor:grab}.living-canvas:active{cursor:grabbing}
+
+.living-canvas{left:50%;right:auto;width:auto;max-width:100%;aspect-ratio:1263/1246;translate:-50% 0}
