@@ -32,6 +32,10 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ## Change log
 
+### 2026-12-18
+
+- Published the user-approved rebuilt portrait with cursor gaze, blink and gentle cheek drag, using an opaque background matched to the hero to avoid damaged transparent edges. Preserved the motion toggle, reduced-motion fallback and newer changes. Files: `src/LivingPortrait.tsx`, `src/main.tsx`, `src/content.ts`, `src/style.css`, `public/assets/portrait/rebuilt-opaque.webp`. Build passed and desktop/mobile browser layouts and pause state checked; physical iPhone verification remains outstanding.
+
 ### 2026-12-17
 
 - Restored the original static hero portrait at the user’s request. Files: `src/main.tsx`, `src/content.ts`. Production build passed; publication requested.

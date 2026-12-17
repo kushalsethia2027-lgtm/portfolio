@@ -101,4 +101,11 @@ html{scroll-behavior:smooth}.about-section{min-height:100svh;padding:140px 24px 
 }
 
 /* Remove contaminated outline from both portrait rendering paths. */
-.living-portrait > img.portrait{filter:url(#portrait-edge-cleanup)}
+
+
+/* Keep the dark portrait canvas clear of the hero title. */
+@media(min-width:901px){.heading-wrap{z-index:15;pointer-events:none}}
+
+.living-portrait > img.portrait{mix-blend-mode:lighten}
+
+.living-portrait{isolation:isolate}.living-portrait > img.portrait{mix-blend-mode:normal}.living-portrait:before{content:"";position:absolute;inset:0;background:#0c0c0c;z-index:1;pointer-events:none;mix-blend-mode:lighten}
