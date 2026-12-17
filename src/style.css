@@ -110,3 +110,9 @@ html{scroll-behavior:smooth}.about-section{min-height:100svh;padding:140px 24px 
 
 
 .living-portrait > img.portrait{mask:url(/assets/portrait/silhouette.svg) center/100% 100% no-repeat;-webkit-mask:url(/assets/portrait/silhouette.svg) center/100% 100% no-repeat}
+
+/* Align the visible centres of the lower decorations with the upper pair. */
+@media(min-width:768px){
+ .jack-object{left:calc(4% + 16px)}
+ .jack-group{right:calc(4% - 27px)}
+}
