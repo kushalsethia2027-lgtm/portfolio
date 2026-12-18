@@ -34,6 +34,11 @@ This file gives future assistants shared context for Kushal Sethia's portfolio. 
 
 ### 2026-12-18
 
+- Removed the fixed CSS canvas mask that clipped outward cheek drag; the shader silhouette continues to deform with the mesh. Added a pull-strength-driven squint and smile lift with spring release, retaining transparent-pixel cleanup and the static mask. Files: `src/LivingPortrait.tsx`, `src/style.css`. Production build passed; desktop 1440px and mobile 390px browser screenshots inspected, with no page overflow. User approved publication; physical-phone touch testing remains outstanding.
+
+
+### 2026-12-18
+
 - Aligned the visible centres of the lower About illustrations with the top pair on mobile, accounting for transparent image margins. File: `src/style.css`. Production build passed and 390px preview inspected; publication requested.
 
 

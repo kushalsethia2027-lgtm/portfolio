@@ -117,12 +117,8 @@ html{scroll-behavior:smooth}.about-section{min-height:100svh;padding:140px 24px 
  .jack-group{right:calc(4% - 27px)}
 }
 
-/* Clip the animated canvas as well as the still image so its transparent
-   rectangle cannot be composited over the heading or hero background. */
-.living-portrait > canvas.portrait{
- mask:url(/assets/portrait/silhouette.svg) center/100% 100% no-repeat;
- -webkit-mask:url(/assets/portrait/silhouette.svg) center/100% 100% no-repeat;
-}
+/* The shader silhouette moves with the cheek mesh; a fixed CSS mask clips it. */
+.living-portrait > canvas.portrait{mask:none;-webkit-mask:none}
 
 /* Align the visible artwork, accounting for transparent image margins. */
 @media(max-width:767px){
